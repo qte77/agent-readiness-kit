@@ -1,7 +1,7 @@
 {
   "propertyId": "qte77-github-io",
   "url": "https://qte77.github.io",
-  "scannedAt": "2026-12-07T06:19:26.393Z",
+  "scannedAt": "2026-12-12T20:25:50.651Z",
   "findings": [
     {
       "id": "wellKnown.agent-instruction",
@@ -18,9 +18,11 @@
       "id": "wellKnown.ai-catalog",
       "category": "Discovery",
       "source": "wellKnown",
-      "status": "fail",
-      "summary": "/.well-known/ai-catalog.json returned 404 (not found)",
-      "remediation": "Publish a /.well-known/ard.json per the Agentic Resource Discovery (ARD) v0.91 convention (https://agenticresourcediscovery.org/spec/); the legacy /.well-known/ai-catalog.json path is still accepted as a fallback but is no longer the spec's canonical name."
+      "status": "pass",
+      "summary": "/.well-known/ard.json present and parses as valid JSON",
+      "evidence": {
+        "httpStatus": 200
+      }
     },
     {
       "id": "wellKnown.agent-skills-index",
@@ -34,17 +36,22 @@
       "id": "wellKnown.api-catalog",
       "category": "Discovery",
       "source": "wellKnown",
-      "status": "fail",
-      "summary": "/.well-known/api-catalog returned 404 (not found)",
-      "remediation": "Publish a /.well-known/api-catalog per RFC 9727."
+      "status": "pass",
+      "summary": "/.well-known/api-catalog present and parses as valid JSON",
+      "evidence": {
+        "httpStatus": 200
+      }
     },
     {
       "id": "wellKnown.auth-md",
       "category": "Identity & Auth",
       "source": "wellKnown",
-      "status": "fail",
-      "summary": "/auth.md returned 404 (not found)",
-      "remediation": "Publish a non-trivial /auth.md per the WorkOS auth.md convention (https://workos.com/auth-md)."
+      "status": "pass",
+      "summary": "/auth.md present with non-trivial content",
+      "evidence": {
+        "httpStatus": 200,
+        "bodyLength": 1904
+      }
     },
     {
       "id": "wellKnown.oauth-protected-resource",
@@ -76,11 +83,11 @@
       "id": "wellKnown.dev-resource-discovery",
       "category": "Discovery",
       "source": "wellKnown",
-      "status": "warn",
-      "summary": "/developers returned HTTP 503",
-      "remediation": "Publish a /developers portal page or an equivalent developer-docs entrypoint (this is a fuzzy presence/plausibility check, not a strict schema check).",
+      "status": "pass",
+      "summary": "/developers present with non-trivial content",
       "evidence": {
-        "httpStatus": 503
+        "httpStatus": 200,
+        "bodyLength": 7258
       }
     },
     {
@@ -213,12 +220,12 @@
       "id": "oraAi.markdown-negotiation",
       "category": "Content",
       "source": "oraAi",
-      "status": "fail",
-      "summary": "ora.ai check \"Markdown agent docs\" (markdown-negotiation) reported status \"fail\"",
+      "status": "pass",
+      "summary": "ora.ai check \"Markdown agent docs\" (markdown-negotiation) reported status \"pass\"",
       "evidence": {
-        "score": 0,
+        "score": 1,
         "maxScore": 1,
-        "details": "Missing markdown content negotiation. Homepage returned text/html when probed with Accept: text/markdown (expected text/markdown), and none of the well-known root paths (/llms.md, /auth.md, /agents.md, /developers.md, /api.md, /index.md, /skill.md, /agent.md, /developer.md) returned markdown. Cold-arrival agents that land on the homepage from web search cannot get a markdown representation - serve text/markdown on the homepage via Accept negotiation, or publish a static /llms.md at the root.",
+        "details": "Path-suffix markdown docs served with text/markdown content-type: /auth.md",
         "recommendation": "Pick one: (a) return Content-Type: text/markdown on GET <homepage> when the request sends Accept: text/markdown, or (b) publish a static /llms.md, /auth.md, or /agents.md file at your root with real markdown content. Option (b) is usually a single static file. This is the cold-discovery path for agents that land at your homepage from web search without reading llms.txt first."
       }
     },
@@ -257,7 +264,7 @@
       "evidence": {
         "level": 2,
         "levelName": "Bot-Aware",
-        "scannedAt": "2026-12-07T06:18:38.579Z",
+        "scannedAt": "2026-12-12T20:25:01.081Z",
         "checks": {
           "discoverability": {
             "robotsTxt": {
@@ -279,7 +286,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a66169efba2fca2b-IAD",
+                      "cf-ray": "a68f74964e11d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -341,7 +348,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/xml",
-                      "cf-ray": "a66169efda5eca2b-IAD",
+                      "cf-ray": "a68f7496fedcd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -360,7 +367,7 @@
                   }
                 }
               ],
-              "durationMs": 32
+              "durationMs": 97
             },
             "linkHeaders": {
               "status": "fail",
@@ -381,7 +388,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169f00ab5ca2b-IAD",
+                      "cf-ray": "a68f7498b904d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -400,7 +407,7 @@
                   }
                 }
               ],
-              "durationMs": 41
+              "durationMs": 275
             },
             "dnsAid": {
               "status": "fail",
@@ -607,7 +614,7 @@
                   }
                 }
               ],
-              "durationMs": 7
+              "durationMs": 3
             }
           },
           "contentAccessibility": {
@@ -653,7 +660,7 @@
                   }
                 }
               ],
-              "durationMs": 139
+              "durationMs": 486
             },
             "searchForAgents": {
               "status": "fail",
@@ -693,7 +700,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efca54ca2b-IAD",
+                      "cf-ray": "a68f7496fed8d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -718,7 +725,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efca56ca2b-IAD",
+                      "cf-ray": "a68f7496fed9d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -738,7 +745,7 @@
                   }
                 }
               ],
-              "durationMs": 11
+              "durationMs": 99
             }
           },
           "botAccessControl": {
@@ -1085,7 +1092,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a66169efba2fca2b-IAD",
+                      "cf-ray": "a68f74964e11d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1146,7 +1153,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a66169efba2fca2b-IAD",
+                      "cf-ray": "a68f74964e11d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1200,7 +1207,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda5fca2b-IAD",
+                      "cf-ray": "a68f74970ee1d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1219,15 +1226,25 @@
                   }
                 }
               ],
-              "durationMs": 8
+              "durationMs": 103
             }
           },
           "discovery": {
             "apiCatalog": {
-              "status": "fail",
-              "message": "API Catalog not found",
+              "status": "pass",
+              "message": "API Catalog found with 2 APIs listed",
               "messageRef": {
-                "code": "check.apiCatalog.notFound"
+                "code": "check.apiCatalog.found",
+                "params": {
+                  "apiCount": 2
+                }
+              },
+              "details": {
+                "apiCount": 2,
+                "linksetEntries": 2,
+                "hasItems": true,
+                "hasNestedCatalogs": false,
+                "correctContentType": false
               },
               "evidence": [
                 {
@@ -1241,30 +1258,47 @@
                     }
                   },
                   "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
+                    "status": 200,
+                    "statusText": "OK",
                     "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169effa93ca2b-IAD",
+                      "content-type": "application/octet-stream",
+                      "cf-ray": "a68f74982849d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
-                    }
+                    },
+                    "bodyPreview": "{\"linkset\":[{\"anchor\":\"https://qte77.github.io/.well-known/api-catalog\",\"item\":[{\"href\":\"https://agenthud-api.abizz.dev\"}]},{\"anchor\":\"https://agenthud-api.abizz.dev\",\"service-desc\":[{\"href\":\"https://qte77.github.io/openapi.json\",\"type\":\"application/json\"}],\"service-doc\":[{\"href\":\"https://qte77.github.io/developers/\",\"type\":\"text/html\"},{\"href\":\"https://qte77.github.io/agenthud-agui-a2ui/\",\"type\":\"text/html\"}]}]}"
                   },
                   "finding": {
-                    "outcome": "negative",
-                    "summary": "Server returned 404 -- API Catalog not found"
+                    "outcome": "positive",
+                    "summary": "Received 200 with valid JSON response"
+                  }
+                },
+                {
+                  "action": "validate",
+                  "label": "Validate Linkset structure",
+                  "finding": {
+                    "outcome": "positive",
+                    "summary": "Found \"linkset\" array with 2 entries"
+                  }
+                },
+                {
+                  "action": "validate",
+                  "label": "Analyze linkset entries",
+                  "finding": {
+                    "outcome": "positive",
+                    "summary": "2 APIs listed, content-type is not application/linkset+json"
                   }
                 },
                 {
                   "action": "conclude",
                   "label": "Conclusion",
                   "finding": {
-                    "outcome": "negative",
-                    "summary": "API Catalog not found"
+                    "outcome": "positive",
+                    "summary": "API Catalog found with 2 APIs listed"
                   }
                 }
               ],
-              "durationMs": 30
+              "durationMs": 265
             },
             "oauthDiscovery": {
               "status": "fail",
@@ -1285,7 +1319,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda61ca2b-IAD",
+                      "cf-ray": "a68f74970ee2d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1307,7 +1341,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda6cca2b-IAD",
+                      "cf-ray": "a68f74970ee3d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1326,7 +1360,7 @@
                   }
                 }
               ],
-              "durationMs": 20
+              "durationMs": 110
             },
             "oauthProtectedResource": {
               "status": "fail",
@@ -1347,7 +1381,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda78ca2b-IAD",
+                      "cf-ray": "a68f74979f91d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1369,7 +1403,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda6eca2b-IAD",
+                      "cf-ray": "a68f74977f6fd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1388,13 +1422,13 @@
                   }
                 }
               ],
-              "durationMs": 15
+              "durationMs": 170
             },
             "authMd": {
               "status": "fail",
-              "message": "auth.md not found",
+              "message": "auth.md exists but does not describe agent registration",
               "messageRef": {
-                "code": "check.authMd.notFound"
+                "code": "check.authMd.registrationMissing"
               },
               "evidence": [
                 {
@@ -1408,18 +1442,27 @@
                     }
                   },
                   "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
+                    "status": 200,
+                    "statusText": "OK",
                     "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efda79ca2b-IAD",
+                      "content-type": "text/markdown; charset=utf-8",
+                      "cf-ray": "a68f74979f94d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
-                    }
+                    },
+                    "bodyPreview": "# auth.md\n\nAuthentication for `https://qte77.github.io` and for the agenthud API at\n`https://agenthud-api.abizz.dev`. Neither issues or requires credentials of its own: there is no\nOAuth, no API key, no account, no authorization server and no client registration.\n\n## This site\n\n`https://qte77.github.io` is a static GitHub Pages site. Every page and file on it is public and\nneeds no credentials.\n\n## agenthud API\n\nThe live agent described in [`/.well-known/agent-card.json`](https://qte77.github.io..."
                   },
                   "finding": {
+                    "outcome": "positive",
+                    "summary": "Received 200 response with content-type: text/markdown; charset=utf-8"
+                  }
+                },
+                {
+                  "action": "parse",
+                  "label": "Detect Auth.md registration markers",
+                  "finding": {
                     "outcome": "negative",
-                    "summary": "Server returned 404 - auth.md not found"
+                    "summary": "No Auth.md agent registration markers found"
                   }
                 },
                 {
@@ -1427,11 +1470,11 @@
                   "label": "Conclusion",
                   "finding": {
                     "outcome": "negative",
-                    "summary": "auth.md not found"
+                    "summary": "auth.md exists but does not describe agent registration"
                   }
                 }
               ],
-              "durationMs": 15
+              "durationMs": 186
             },
             "mcpServerCard": {
               "status": "fail",
@@ -1452,7 +1495,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efea7dca2b-IAD",
+                      "cf-ray": "a68f74979f98d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1474,7 +1517,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efea80ca2b-IAD",
+                      "cf-ray": "a68f7497af9fd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1496,7 +1539,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efea7fca2b-IAD",
+                      "cf-ray": "a68f7497af9ed0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1515,7 +1558,7 @@
                   }
                 }
               ],
-              "durationMs": 32
+              "durationMs": 199
             },
             "a2aAgentCard": {
               "status": "pass",
@@ -1566,7 +1609,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a66169efea87ca2b-IAD",
+                      "cf-ray": "a68f7497afa8d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1602,7 +1645,7 @@
                   }
                 }
               ],
-              "durationMs": 26
+              "durationMs": 188
             },
             "agentSkills": {
               "status": "fail",
@@ -1623,7 +1666,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efea8eca2b-IAD",
+                      "cf-ray": "a68f7498082fd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1645,7 +1688,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169f00ab6ca2b-IAD",
+                      "cf-ray": "a68f7498b90fd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1664,7 +1707,7 @@
                   }
                 }
               ],
-              "durationMs": 60
+              "durationMs": 355
             },
             "webMcp": {
               "status": "fail",
@@ -1710,7 +1753,7 @@
                   }
                 }
               ],
-              "durationMs": 3397
+              "durationMs": 4010
             },
             "ard": {
               "status": "fail",
@@ -1750,7 +1793,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efca55ca2b-IAD",
+                      "cf-ray": "a68f7496fedbd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1799,7 +1842,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -1819,7 +1862,7 @@
                 "discoveryMechanisms": [],
                 "searchEndpoints": []
               },
-              "durationMs": 22
+              "durationMs": 78
             },
             "personalAgentProtocol": {
               "status": "fail",
@@ -1847,7 +1890,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169efba2eca2b-IAD",
+                      "cf-ray": "a68f74964e10d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1862,7 +1905,7 @@
                   }
                 }
               ],
-              "durationMs": 15
+              "durationMs": 94
             }
           },
           "commerce": {
@@ -1891,7 +1934,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169effaa3ca2b-IAD",
+                      "cf-ray": "a68f74983874d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1913,7 +1956,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169f00aa7ca2b-IAD",
+                      "cf-ray": "a68f74983878d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1935,7 +1978,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169f00aa9ca2b-IAD",
+                      "cf-ray": "a68f74984883d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1957,7 +2000,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json",
-                      "cf-ray": "a66169effa9eca2b-IAD",
+                      "cf-ray": "a68f74982858d0a0-PDX",
                       "cf-cache-status": "DYNAMIC"
                     }
                   }
@@ -1983,7 +2026,7 @@
                   }
                 }
               ],
-              "durationMs": 356
+              "durationMs": 1285
             },
             "mpp": {
               "status": "neutral",
@@ -2010,7 +2053,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a66169f00aacca2b-IAD",
+                      "cf-ray": "a68f749888d4d0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2029,7 +2072,7 @@
                   }
                 }
               ],
-              "durationMs": 36
+              "durationMs": 356
             },
             "ucp": {
               "status": "neutral",
@@ -2056,7 +2099,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169effa9cca2b-IAD",
+                      "cf-ray": "a68f7498284dd0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2075,7 +2118,7 @@
                   }
                 }
               ],
-              "durationMs": 37
+              "durationMs": 271
             },
             "acp": {
               "status": "neutral",
@@ -2102,7 +2145,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a66169f00aafca2b-IAD",
+                      "cf-ray": "a68f7498a8fad0a0-PDX",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2121,7 +2164,7 @@
                   }
                 }
               ],
-              "durationMs": 46
+              "durationMs": 343
             },
             "ap2": {
               "status": "neutral",
@@ -2192,18 +2235,18 @@
       }
     }
   ],
-  "score": 47,
-  "grade": "D",
+  "score": 61,
+  "grade": "C",
   "oraAiChecks": {
     "mapped": 6,
     "unmapped": [
       {
         "id": "ard-catalog",
-        "status": "fail",
-        "score": 0,
+        "status": "pass",
+        "score": 1,
         "maxScore": 1,
-        "details": "No /.well-known/ard.json, no same-site rel=\"ard\" link, and no legacy /.well-known/ai-catalog.json",
-        "recommendation": "Publish an Agentic Resource Discovery catalog at /.well-known/ard.json so AI clients can discover your agentic resources (MCP servers, agents, skills, APIs). See https://agenticresourcediscovery.org/"
+        "details": "ARD catalog valid at /.well-known/ard.json - 1/1 entries",
+        "recommendation": "Add a trustManifest with an identity (a did:web, https or spiffe URI on your own domain) to catalog entries, plus any attestations, provenance or signature, so clients can verify your resources with progressive trust"
       },
       {
         "id": "ai-catalog-published",
@@ -2215,19 +2258,19 @@
       },
       {
         "id": "ard-entries-valid",
-        "status": "na",
-        "score": 0,
+        "status": "pass",
+        "score": 2,
         "maxScore": 2,
-        "details": "No catalog at /.well-known/ard.json, a rel=\"ard\" link, or /.well-known/ai-catalog.json - entry validity applies only to published catalogs",
+        "details": "All 1 entries valid with domain-anchored urn:air identifiers (catalog at /.well-known/ard.json)",
         "recommendation": "Make every catalog entry fully valid: a domain-anchored urn:air identifier, a displayName, a media type, and exactly one of url or data. Applies to the catalog at /.well-known/ard.json, behind a rel=\"ard\" link, or at the legacy /.well-known/ai-catalog.json."
       },
       {
         "id": "ard-trust-manifest",
-        "status": "na",
+        "status": "fail",
         "score": 0,
         "maxScore": 2,
-        "details": "No catalog at /.well-known/ard.json, a rel=\"ard\" link, or /.well-known/ai-catalog.json - trust metadata applies only to published catalogs",
-        "recommendation": "Add a trustManifest to your ARD catalog entries (ard.json or a rel=\"ard\" source) with an identity on your own domain (a did:web, https or spiffe URI) plus any compliance attestations, provenance or signature, or a trustManifests array to entries in /.well-known/ai-catalog.json where each manifest names its contributor (an absolute URI) and carries a signature, a trust schema, or non-empty attestations, provenance or extensions (a signed manifest also needs a subject repeating its entry's identifier, type and digest), so clients can verify your resources with progressive trust."
+        "details": "No entry carries a trustManifest or trustManifests",
+        "recommendation": "Add a trustManifest with an identity (a did:web, https or spiffe URI on your own domain) to catalog entries, plus any attestations, provenance or signature, so clients can verify your resources with progressive trust"
       },
       {
         "id": "agentic-search-specific",
@@ -2250,7 +2293,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "AI search crawlers: allowed in 18 of 18 checks (3 crawlers on 6 pages). AI training crawlers: allowed in 12 of 12 checks (2 crawlers on 6 pages), not scored. No applicable crawl or usage restriction found for 3 search crawlers (oai-searchbot, claude-searchbot, perplexitybot) on 6 public pages: https://qte77.github.io/, https://qte77.github.io/404, https://qte77.github.io/SegFormer-Part3-Quantization-Description/, https://qte77.github.io/ai-agents-tools-list/, https://qte77.github.io/ml-transformer-distiled-1/, https://qte77.github.io/pipettebot-sub-150-pipetting-robot/. Declared policy only; absence of a Content Signal expresses no usage preference. Paths outside this sample, live bot access, indexing, and model training are not verified. Policy excerpts (only search crawlers affect this score): *: search=yes, ai-input=yes, ai-train=no; gptbot: Allow: /; claudebot: Allow: /; google-extended: Allow: /",
+        "details": "AI search crawlers: allowed in 18 of 18 checks (3 crawlers on 6 pages). AI training crawlers: allowed in 12 of 12 checks (2 crawlers on 6 pages), not scored. No applicable crawl or usage restriction found for 3 search crawlers (oai-searchbot, claude-searchbot, perplexitybot) on 6 public pages: https://qte77.github.io/, https://qte77.github.io/404, https://qte77.github.io/SegFormer-Part4-Quantization-Difficulties-Part1/, https://qte77.github.io/ai-coding-tools-list/, https://qte77.github.io/ml-transfomer-pro-con/, https://qte77.github.io/page5/. Declared policy only; absence of a Content Signal expresses no usage preference. Paths outside this sample, live bot access, indexing, and model training are not verified. Policy excerpts (only search crawlers affect this score): *: search=yes, ai-input=yes, ai-train=no; gptbot: Allow: /; claudebot: Allow: /; google-extended: Allow: /",
         "recommendation": "In robots.txt, allow the AI search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot) to read your public pages, so AI search can find and cite them. The result shows which pages and which robots.txt lines block them. Keep private and account pages blocked. Blocking AI training crawlers such as GPTBot and ClaudeBot is your choice and never lowers this score. Visits that people ask an AI to make are covered by a separate check. Serve robots.txt as plain text: a server error makes crawlers treat the whole site as blocked, and an HTML page gives them no rules."
       },
       {
@@ -2313,7 +2356,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "Valid sitemap found at https://qte77.github.io/sitemap.xml with 40 entries",
+        "details": "Valid sitemap found at https://qte77.github.io/sitemap.xml with 42 entries",
         "recommendation": "Add a valid XML sitemap at /sitemap.xml listing all indexable URLs. Include lastmod dates and keep it under 50MB."
       },
       {
@@ -2353,7 +2396,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "60 official skills published on skills.sh - 142 total installs (skills.sh/qte77)",
+        "details": "61 official skills published on skills.sh - 146 total installs (skills.sh/qte77)",
         "recommendation": "Publish agent skills on skills.sh so AI agents can discover your product's capabilities. Create a SKILL.md in your GitHub repo and register it with 'npx skills add'. See skills.sh/docs."
       },
       {
@@ -2446,10 +2489,10 @@
       },
       {
         "id": "public-api-docs",
-        "status": "fail",
-        "score": 0,
+        "status": "warning",
+        "score": 1.33,
         "maxScore": 4,
-        "details": "No public API or documentation page linked from homepage",
+        "details": "Documentation found at /developers but not linked from homepage",
         "recommendation": "Publish API documentation at a discoverable URL (/docs, /api, /developers). Include authentication, endpoints, and example requests."
       },
       {
@@ -2457,7 +2500,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "Skills.sh presence exists but limited - 142 installs (goal: 200+)",
+        "details": "Skills.sh presence exists but limited - 146 installs (goal: 200+)",
         "recommendation": "Expand your skills.sh presence with multiple skill repos covering different use cases. Add descriptive skill names, clear SKILL.md files, and organize by capability area."
       },
       {
@@ -2481,8 +2524,8 @@
         "status": "warning",
         "score": 0.5,
         "maxScore": 1,
-        "details": "Organization schema found but missing: contactPoint, address",
-        "recommendation": "Add Organization JSON-LD that includes both contactPoint (with email/phone and contactType) and address (PostalAddress). This lets AI verify your business legitimacy and answer contact queries."
+        "details": "Organization schema found but missing: contact details (contactPoint, email or telephone), address",
+        "recommendation": "Add Organization JSON-LD that includes both contact details (an email or telephone on the Organization, or a contactPoint with email/phone and contactType) and address (PostalAddress). This lets AI verify your business legitimacy and answer contact queries."
       },
       {
         "id": "trust-anchors",
@@ -2510,11 +2553,11 @@
       },
       {
         "id": "markdown-frontmatter",
-        "status": "na",
-        "score": 0,
+        "status": "pass",
+        "score": 1,
         "maxScore": 1,
-        "details": "No served markdown found (no root .md docs, no Accept: text/markdown negotiation) - nothing to carry frontmatter",
-        "recommendation": "Open your served markdown docs with a --- frontmatter block carrying title plus at least one of description, canonical, or last-updated. Agents read frontmatter as document metadata without scraping. A Link: rel=\"canonical\" response header also satisfies the canonical slot."
+        "details": "No frontmatter on the 1 served markdown doc. Frontmatter is optional.",
+        "recommendation": "Optional: neither the markdown standards nor the llms.txt spec ask for frontmatter, so there is nothing to change."
       },
       {
         "id": "redirect-hygiene",
@@ -2529,7 +2572,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "All 6 measured pages fit an agent context budget (largest ~2K tokens)",
+        "details": "All 7 measured pages fit an agent context budget (largest ~1K tokens)",
         "recommendation": "Keep each page's extracted text under ~100K characters (~25K tokens) so it fits an agent's context window without truncation. Split oversized reference pages into focused per-topic documents and link them from an index. Check a page with `curl -s <url> | wc -c` and remember agents read the extracted text, not the raw HTML."
       },
       {
@@ -2537,7 +2580,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "Main content starts within the first 5,000 characters of text on all 6 measured pages (latest after 184 characters)",
+        "details": "Main content starts within the first 5,000 characters of text on all 6 measured pages (latest after 199 characters)",
         "recommendation": "Keep the text before your main content under 5,000 characters. Mark the content with a `<main>` element, and trim long navigation, mega menus and cookie text that come before it. Agents that read only the start of a page then reach your content."
       },
       {
@@ -2545,7 +2588,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "Code fences balanced across 1 markdown document",
+        "details": "Code fences balanced across 2 markdown documents",
         "recommendation": "Close every fenced code block (``` or ~~~) in your served markdown. CommonMark treats everything after an unclosed fence as code, so an agent parsing the document silently loses the rest of it. Count fence lines per file - the total must be even."
       },
       {
@@ -2558,18 +2601,18 @@
       },
       {
         "id": "developer-portal",
-        "status": "fail",
-        "score": 0,
+        "status": "pass",
+        "score": 5,
         "maxScore": 5,
-        "details": "No developer portal found",
+        "details": "Developer portal found at /developers",
         "recommendation": "Create a developer portal at /developers with API keys, documentation, quickstart guides, and a sandbox environment."
       },
       {
         "id": "api-catalog-rfc9727",
-        "status": "fail",
-        "score": 0,
+        "status": "warning",
+        "score": 1,
         "maxScore": 2,
-        "details": "No /.well-known/api-catalog found (RFC 9727)",
+        "details": "api-catalog has 1 item(s) but content-type is application/octet-stream (expected application/linkset+json)",
         "recommendation": "Publish an API catalog at /.well-known/api-catalog per RFC 9727. Serve it with Content-Type: application/linkset+json;profile=\"https://www.rfc-editor.org/info/rfc9727\" and include a 'linkset' array with item entries pointing to your OpenAPI specs and service descriptions."
       },
       {
@@ -2636,23 +2679,23 @@
         "status": "warning",
         "score": 3.43,
         "maxScore": 8,
-        "details": "API described in documentation at https://qte77.github.io/openapi.json but no machine-verifiable API surface confirmed. Best-of-protocols score: 3/7.",
+        "details": "API described in documentation at https://qte77.github.io/auth.md but no machine-verifiable API surface confirmed. Best-of-protocols score: 3/7.",
         "recommendation": "Expose a public REST or GraphQL API. AI agents need programmatic access  - not just a web UI  - to integrate with your product."
       },
       {
         "id": "oauth-support",
-        "status": "na",
-        "score": 0,
+        "status": "pass",
+        "score": 5,
         "maxScore": 5,
-        "details": "No OAuth 2.0 or OpenID Connect support detected",
+        "details": "Zero-auth service - documented as open with no authentication required, and API operations responded without credentials",
         "recommendation": "Implement OAuth 2.0 for API authentication. Publish your authorization server metadata at /.well-known/oauth-authorization-server."
       },
       {
         "id": "scoped-permissions",
-        "status": "na",
-        "score": 0,
+        "status": "pass",
+        "score": 5,
         "maxScore": 5,
-        "details": "No declared OAuth scopes, security schemes, or scoped-permission documentation found",
+        "details": "Zero-auth service - no scoping needed, all endpoints are openly accessible to agents",
         "recommendation": "Declare scoped API permissions where machines can read them: named OAuth scopes in your OpenAPI security schemes, or scopes_supported in RFC 9728 protected-resource metadata. Prose descriptions of roles help humans, but agents need the machine-readable declaration to request least-privilege access."
       },
       {
@@ -2678,10 +2721,10 @@
       },
       {
         "id": "onboarding-friction",
-        "status": "warning",
-        "score": 1,
+        "status": "pass",
+        "score": 2,
         "maxScore": 2,
-        "details": "Onboarding signals described but not verified live: zero-auth access",
+        "details": "Zero-friction onboarding verified live: keyless API surface fetched without credentials - no signup step exists",
         "recommendation": "Offer a free tier or trial, self-serve API key generation, and a sandbox environment. Agents can't fill out 'contact sales' forms."
       },
       {
@@ -2694,10 +2737,10 @@
       },
       {
         "id": "auth-md-exists",
-        "status": "fail",
-        "score": 0,
+        "status": "pass",
+        "score": 2,
         "maxScore": 2,
-        "details": "No /auth.md found at site root",
+        "details": "auth.md at https://qte77.github.io/auth.md served as text/markdown; charset=utf-8 (1904 chars)",
         "recommendation": "Publish /auth.md as a markdown prose walkthrough of how agents should obtain credentials. Serve it with Content-Type: text/markdown, lead with a top-level heading, and write at least ~200 chars of real content (not just a placeholder). See the WorkOS auth.md spec at https://github.com/workos/auth.md."
       },
       {
@@ -2705,15 +2748,15 @@
         "status": "fail",
         "score": 0,
         "maxScore": 2,
-        "details": "No /auth.md found at site root",
+        "details": "auth.md at https://qte77.github.io/auth.md lacks WorkOS spec anchors (looked for oauth-protected-resource, oauth-authorization-server, agent_auth, and identity_endpoint etc.) - reads as a generic auth page",
         "recommendation": "Structure /auth.md as the WorkOS spec prescribes: sections for Discover, Pick a method, Register, Claim, Exchange, Use the access_token, Errors, and Revocation, with spec anchor keywords (agent_auth, identity_endpoint, identity_assertion, service_auth, id-jag, WWW-Authenticate). Reference https://github.com/workos/auth.md."
       },
       {
         "id": "auth-md-walkthrough-simulation",
-        "status": "na",
+        "status": "fail",
         "score": 0,
         "maxScore": 2,
-        "details": "/auth.md not found at site root",
+        "details": "Static fallback: walkthrough breaks at discovery - PRM and AS metadata unreachable",
         "recommendation": "Make your published auth-discovery chain traversable end to end: an agent starting at /auth.md (or your protected-resource metadata) should be able to follow the links to your authorization-server metadata and registration endpoint without hitting a dead link. Test the whole path, not just each file in isolation."
       },
       {
@@ -2729,8 +2772,8 @@
         "status": "fail",
         "score": 0,
         "maxScore": 1,
-        "details": "No 401 with WWW-Authenticate: Bearer resource_metadata=... found. Probed [https://qte77.github.io/agenthud-agui-a2ui/, https://qte77.github.io/openapi.json, https://api.qte77.github.io/].",
-        "recommendation": "Return a 401 carrying a spec-shaped `WWW-Authenticate: Bearer resource_metadata=\"<your protected-resource metadata URL>\"` header on your API's primary entry points, so an agent learns your auth requirements from one request instead of hunting for the well-known document. Point the metadata URL at /.well-known/oauth-protected-resource on the host that serves the API. Spec: https://github.com/workos/auth.md."
+        "details": "No 401 with a WWW-Authenticate resource_metadata=... hint found. Probed [https://qte77.github.io/agenthud-agui-a2ui/, https://qte77.github.io/openapi.json, https://api.qte77.github.io/].",
+        "recommendation": "Return a 401 carrying a spec-shaped `WWW-Authenticate: Bearer resource_metadata=\"<your protected-resource metadata URL>\"` header on the API requests that need credentials, so an agent learns your auth requirements from one request instead of hunting for the well-known document. Point the metadata URL at /.well-known/oauth-protected-resource on the host that serves the API, and make the `resource` it names your API's base URL, the address its requests start with. Spec: https://github.com/workos/auth.md."
       },
       {
         "id": "agent-auth-endpoints-reachable",
@@ -3077,7 +3120,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-q9yvrh5c correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
+        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-6kty06b1 correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
         "recommendation": "Keep the correct HTTP 404 status. The remaining requirement is a Markdown error body when agents request Accept: text/markdown. Include at least 20 characters explaining the error and a link to your docs, sitemap, or llms.txt. Verify with `curl -sS -L -i -H 'Accept: text/markdown' https://yourdomain.com/some-path-that-does-not-exist`. Check both the final 404 status and the Markdown body with Content-Type: text/markdown. Checking the status alone does not verify the missing requirement."
       },
       {

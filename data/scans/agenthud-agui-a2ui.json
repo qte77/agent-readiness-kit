@@ -1,7 +1,7 @@
 {
   "propertyId": "agenthud-agui-a2ui",
   "url": "https://qte77.github.io/agenthud-agui-a2ui/",
-  "scannedAt": "2026-12-12T20:26:44.168Z",
+  "scannedAt": "2026-12-14T06:23:07.469Z",
   "findings": [
     {
       "id": "wellKnown.agent-instruction",
@@ -264,7 +264,7 @@
       "evidence": {
         "level": 2,
         "levelName": "Bot-Aware",
-        "scannedAt": "2026-12-12T20:25:57.072Z",
+        "scannedAt": "2026-12-14T06:22:22.023Z",
         "checks": {
           "discoverability": {
             "robotsTxt": {
@@ -286,7 +286,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a68f75f6bc0111c8-PDX",
+                      "cf-ray": "a69b1cf7de5776fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -348,7 +348,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/xml",
-                      "cf-ray": "a68f75f75cdb11c8-PDX",
+                      "cf-ray": "a69b1cf7ee5e76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -367,7 +367,7 @@
                   }
                 }
               ],
-              "durationMs": 88
+              "durationMs": 78
             },
             "linkHeaders": {
               "status": "fail",
@@ -388,7 +388,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f80dc611c8-PDX",
+                      "cf-ray": "a69b1cf85e8576fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -407,7 +407,7 @@
                   }
                 }
               ],
-              "durationMs": 102
+              "durationMs": 73
             },
             "dnsAid": {
               "status": "fail",
@@ -452,7 +452,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -475,7 +475,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -498,7 +498,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -521,7 +521,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -544,7 +544,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":847,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -567,7 +567,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -590,7 +590,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -614,7 +614,7 @@
                   }
                 }
               ],
-              "durationMs": 5
+              "durationMs": 2
             }
           },
           "contentAccessibility": {
@@ -660,7 +660,7 @@
                   }
                 }
               ],
-              "durationMs": 143
+              "durationMs": 691
             },
             "searchForAgents": {
               "status": "fail",
@@ -700,7 +700,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f75cd811c8-PDX",
+                      "cf-ray": "a69b1cf7ee6076fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -725,9 +725,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f75cd711c8-PDX",
+                      "cf-ray": "a69b1cf7ee6176fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     },
                     "bodyPreview": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n  <head>\r\n    <title>404 - Page not found | Recap on ML</title>\r\n    <!-- Begin Jekyll SEO tag v2.8.0 -->\n<meta name=\"generator\" content=\"Jekyll v3.10.0\" />\n<meta property=\"og:title\" content=\"404 - Page not found\" />\n<meta name=\"author\" content=\"qte77\" />\n<meta property=\"og:locale\" content=\"en\" />\n<meta name=\"description\" content=\"Engineering notes by qte77 on AI agents, agentic dev infrastructure, ML evaluation, GitHub Actions, and lab automation — practical, ..."
                   },
@@ -745,7 +745,7 @@
                   }
                 }
               ],
-              "durationMs": 2
+              "durationMs": 8
             }
           },
           "botAccessControl": {
@@ -1092,7 +1092,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a68f75f6bc0111c8-PDX",
+                      "cf-ray": "a69b1cf7de5776fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1153,7 +1153,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a68f75f6bc0111c8-PDX",
+                      "cf-ray": "a69b1cf7de5776fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1207,9 +1207,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76ce711c8-PDX",
+                      "cf-ray": "a69b1cf7ee6376fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   },
                   "finding": {
@@ -1226,7 +1226,7 @@
                   }
                 }
               ],
-              "durationMs": 6
+              "durationMs": 7
             }
           },
           "discovery": {
@@ -1262,7 +1262,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/octet-stream",
-                      "cf-ray": "a68f75f77d1811c8-PDX",
+                      "cf-ray": "a69b1cf81e7376fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1298,7 +1298,7 @@
                   }
                 }
               ],
-              "durationMs": 98
+              "durationMs": 26
             },
             "oauthDiscovery": {
               "status": "fail",
@@ -1307,28 +1307,6 @@
                 "code": "check.oauthDiscovery.notFound"
               },
               "evidence": [
-                {
-                  "action": "fetch",
-                  "label": "GET /.well-known/oauth-authorization-server",
-                  "request": {
-                    "url": "https://qte77.github.io/.well-known/oauth-authorization-server",
-                    "method": "GET"
-                  },
-                  "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
-                    "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76ce911c8-PDX",
-                      "cf-cache-status": "DYNAMIC",
-                      "age": "56"
-                    }
-                  },
-                  "finding": {
-                    "outcome": "negative",
-                    "summary": "oauth-authorization-server returned 404"
-                  }
-                },
                 {
                   "action": "fetch",
                   "label": "GET /.well-known/openid-configuration",
@@ -1341,14 +1319,36 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76cea11c8-PDX",
+                      "cf-ray": "a69b1cf7fe6476fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   },
                   "finding": {
                     "outcome": "negative",
                     "summary": "openid-configuration returned 404"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /.well-known/oauth-authorization-server",
+                  "request": {
+                    "url": "https://qte77.github.io/.well-known/oauth-authorization-server",
+                    "method": "GET"
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "cf-ray": "a69b1cf7fe6776fd-SEA",
+                      "cf-cache-status": "DYNAMIC",
+                      "age": "53"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "negative",
+                    "summary": "oauth-authorization-server returned 404"
                   }
                 },
                 {
@@ -1360,7 +1360,7 @@
                   }
                 }
               ],
-              "durationMs": 8
+              "durationMs": 15
             },
             "oauthProtectedResource": {
               "status": "fail",
@@ -1381,7 +1381,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76cec11c8-PDX",
+                      "cf-ray": "a69b1cf7fe6a76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1403,7 +1403,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76ceb11c8-PDX",
+                      "cf-ray": "a69b1cf7fe6876fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1422,7 +1422,7 @@
                   }
                 }
               ],
-              "durationMs": 95
+              "durationMs": 87
             },
             "authMd": {
               "status": "fail",
@@ -1446,7 +1446,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/markdown; charset=utf-8",
-                      "cf-ray": "a68f75f76cf911c8-PDX",
+                      "cf-ray": "a69b1cf7fe6b76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1474,7 +1474,7 @@
                   }
                 }
               ],
-              "durationMs": 87
+              "durationMs": 18
             },
             "mcpServerCard": {
               "status": "fail",
@@ -1495,9 +1495,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76cff11c8-PDX",
+                      "cf-ray": "a69b1cf80e6d76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1517,9 +1517,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76d0011c8-PDX",
+                      "cf-ray": "a69b1cf80e6f76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1539,9 +1539,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f76cfd11c8-PDX",
+                      "cf-ray": "a69b1cf80e6c76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   },
                   "finding": {
@@ -1558,7 +1558,7 @@
                   }
                 }
               ],
-              "durationMs": 16
+              "durationMs": 21
             },
             "a2aAgentCard": {
               "status": "pass",
@@ -1609,7 +1609,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a68f75f77d0f11c8-PDX",
+                      "cf-ray": "a69b1cf80e7176fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1645,7 +1645,7 @@
                   }
                 }
               ],
-              "durationMs": 102
+              "durationMs": 24
             },
             "agentSkills": {
               "status": "fail",
@@ -1666,9 +1666,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f77d1411c8-PDX",
+                      "cf-ray": "a69b1cf81e7276fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   },
                   "finding": {
@@ -1688,9 +1688,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f80dca11c8-PDX",
+                      "cf-ray": "a69b1cf85e8876fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1707,7 +1707,7 @@
                   }
                 }
               ],
-              "durationMs": 104
+              "durationMs": 59
             },
             "webMcp": {
               "status": "fail",
@@ -1753,7 +1753,7 @@
                   }
                 }
               ],
-              "durationMs": 4097
+              "durationMs": 4864
             },
             "ard": {
               "status": "fail",
@@ -1793,9 +1793,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f75cd911c8-PDX",
+                      "cf-ray": "a69b1cf7ee5f76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   },
                   "finding": {
@@ -1819,7 +1819,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -1842,7 +1842,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -1862,7 +1862,7 @@
                 "discoveryMechanisms": [],
                 "searchEndpoints": []
               },
-              "durationMs": 2
+              "durationMs": 9
             },
             "personalAgentProtocol": {
               "status": "fail",
@@ -1890,9 +1890,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f6bc0011c8-PDX",
+                      "cf-ray": "a69b1cf7de5876fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "54"
                     }
                   }
                 },
@@ -1905,7 +1905,7 @@
                   }
                 }
               ],
-              "durationMs": 13
+              "durationMs": 7
             }
           },
           "commerce": {
@@ -1934,7 +1934,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f7ed9d11c8-PDX",
+                      "cf-ray": "a69b1cf82e7776fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1956,9 +1956,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f7fda911c8-PDX",
+                      "cf-ray": "a69b1cf82e7976fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1978,9 +1978,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f7fdb311c8-PDX",
+                      "cf-ray": "a69b1cf83e7a76fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -2000,7 +2000,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f7ed9f11c8-PDX",
+                      "cf-ray": "a69b1cf82e7876fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2022,7 +2022,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json",
-                      "cf-ray": "a68f75f78d2711c8-PDX",
+                      "cf-ray": "a69b1cf81e7676fd-SEA",
                       "cf-cache-status": "DYNAMIC"
                     }
                   }
@@ -2048,7 +2048,7 @@
                   }
                 }
               ],
-              "durationMs": 573
+              "durationMs": 453
             },
             "mpp": {
               "status": "neutral",
@@ -2075,7 +2075,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a68f75f7fdb711c8-PDX",
+                      "cf-ray": "a69b1cf84e8076fd-SEA",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2094,7 +2094,7 @@
                   }
                 }
               ],
-              "durationMs": 193
+              "durationMs": 56
             },
             "ucp": {
               "status": "neutral",
@@ -2121,9 +2121,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f77d1c11c8-PDX",
+                      "cf-ray": "a69b1cf81e7476fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -2140,7 +2140,7 @@
                   }
                 }
               ],
-              "durationMs": 26
+              "durationMs": 29
             },
             "acp": {
               "status": "neutral",
@@ -2167,9 +2167,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a68f75f7fdc011c8-PDX",
+                      "cf-ray": "a69b1cf84e8276fd-SEA",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "56"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -2186,7 +2186,7 @@
                   }
                 }
               ],
-              "durationMs": 101
+              "durationMs": 57
             },
             "ap2": {
               "status": "neutral",
@@ -2418,7 +2418,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "61 official skills published on skills.sh - 146 total installs (skills.sh/qte77)",
+        "details": "61 official skills published on skills.sh - 147 total installs (skills.sh/qte77)",
         "recommendation": "Publish agent skills on skills.sh so AI agents can discover your product's capabilities. Create a SKILL.md in your GitHub repo and register it with 'npx skills add'. See skills.sh/docs."
       },
       {
@@ -2522,7 +2522,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "Skills.sh presence exists but limited - 146 installs (goal: 200+)",
+        "details": "Skills.sh presence exists but limited - 147 installs (goal: 200+)",
         "recommendation": "Expand your skills.sh presence with multiple skill repos covering different use cases. Add descriptive skill names, clear SKILL.md files, and organize by capability area."
       },
       {
@@ -3142,7 +3142,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-pcgqqzzg correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
+        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-w9g8iwcm correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
         "recommendation": "Keep the correct HTTP 404 status. The remaining requirement is a Markdown error body when agents request Accept: text/markdown. Include at least 20 characters explaining the error and a link to your docs, sitemap, or llms.txt. Verify with `curl -sS -L -i -H 'Accept: text/markdown' https://yourdomain.com/some-path-that-does-not-exist`. Check both the final 404 status and the Markdown body with Content-Type: text/markdown. Checking the status alone does not verify the missing requirement."
       },
       {

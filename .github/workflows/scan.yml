@@ -20,6 +20,8 @@ jobs:
   scan:
     name: scan properties
     runs-on: ubuntu-latest
+    # A scan takes about 4 minutes; the merge wait below adds up to 15.
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -90,10 +92,20 @@ jobs:
             '{message: $m, tree: $t, parents: [$p]}' > "$tmp/commit.json"
           commit=$(gh api "repos/$REPO/git/commits" --input "$tmp/commit.json" --jq '.sha')
 
+          note() {
+            echo "::warning::$1"
+            echo "- $1" >> "$GITHUB_STEP_SUMMARY"
+          }
+
           # Each run commits a full scan on top of main, so a scan PR still open from an earlier
-          # run is superseded: close it and delete its branch before opening the new one.
-          for old in $(gh api "repos/$REPO/pulls?state=open&per_page=100" \
-            --jq '.[] | select(.head.ref | startswith("chore/scan-results-")) | .number'); do
+          # run is superseded: close it and delete its branch before opening the new one. Only
+          # PRs this workflow opened qualify: same repo (no forks) and authored by the bot.
+          open_prs=$(gh api --paginate "repos/$REPO/pulls?state=open&per_page=100")
+          superseded=$(jq -r --arg repo "$REPO" '.[]
+            | select(.head.repo.full_name == $repo and .user.login == "github-actions[bot]"
+                     and (.head.ref | startswith("chore/scan-results-")))
+            | .number' <<< "$open_prs")
+          for old in $superseded; do
             gh pr close "$old" -R "$REPO" --delete-branch -c "Superseded by a newer scan."
           done
 
@@ -115,16 +127,18 @@ jobs:
             state=$(gh pr view "$branch" --json state --jq '.state' || echo UNKNOWN)
             case "$state" in
               MERGED)
-                gh api -X DELETE "repos/$REPO/git/refs/heads/$branch" > /dev/null 2>&1 \
-                  && echo "deleted merged branch $branch" \
-                  || echo "::warning::could not delete branch $branch (already deleted?)"
+                if gh api -X DELETE "repos/$REPO/git/refs/heads/$branch" > /dev/null 2>&1; then
+                  echo "deleted merged branch $branch"
+                else
+                  note "could not delete branch $branch (already deleted?)"
+                fi
                 exit 0
                 ;;
               CLOSED)
-                echo "::warning::PR for $branch was closed without merging; branch kept"
+                note "PR for $branch was closed without merging; branch kept"
                 exit 0
                 ;;
             esac
             sleep 15
           done
-          echo "::warning::PR for $branch not merged after 15 minutes; branch kept for the open PR"
+          note "PR for $branch not merged after 15 minutes; branch kept for the open PR"

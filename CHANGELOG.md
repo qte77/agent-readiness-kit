@@ -24,6 +24,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Scan PRs no longer leave their branch behind: after enabling auto-merge, the "Commit scan
+  results" step waits for the merge (up to about 15 minutes) and deletes the branch itself,
+  since neither `--delete-branch` with `--auto` nor the repo's delete-on-merge setting did. A
+  scan PR still open from an earlier run is closed as superseded, and the workflow runs one at
+  a time (`concurrency: scan`), so a run never adds a second open scan PR.
 - `data/scans/agenthud-agui-a2ui.json`, `data/scans/qte77-github-io.json`: re-ran `make scan`
   after `qte77.github.io`'s agent-card was repointed at the agenthud Worker's new domain
   (qte77.github.io PR #63) — both checkpoints had still been citing the old workers.dev URL for

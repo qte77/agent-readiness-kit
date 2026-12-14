@@ -11,6 +11,11 @@ permissions:
   issues: write
   pull-requests: write
 
+# A manual run during the weekly one would open a second scan PR; run one at a time.
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
 jobs:
   scan:
     name: scan properties
@@ -85,6 +90,13 @@ jobs:
             '{message: $m, tree: $t, parents: [$p]}' > "$tmp/commit.json"
           commit=$(gh api "repos/$REPO/git/commits" --input "$tmp/commit.json" --jq '.sha')
 
+          # Each run commits a full scan on top of main, so a scan PR still open from an earlier
+          # run is superseded: close it and delete its branch before opening the new one.
+          for old in $(gh api "repos/$REPO/pulls?state=open&per_page=100" \
+            --jq '.[] | select(.head.ref | startswith("chore/scan-results-")) | .number'); do
+            gh pr close "$old" -R "$REPO" --delete-branch -c "Superseded by a newer scan."
+          done
+
           branch="chore/scan-results-$(date -u +%Y%m%d%H%M%S)"
           gh api "repos/$REPO/git/refs" -f "ref=refs/heads/$branch" -f "sha=$commit" --jq '.ref' > /dev/null
 
@@ -93,4 +105,26 @@ jobs:
             --base main --head "$branch"
           # Required status check (CodeFactor) hasn't reported yet seconds after PR
           # creation, so an immediate merge is rejected; --auto waits for it instead.
-          gh pr merge "$branch" --squash --auto --delete-branch
+          gh pr merge "$branch" --squash --auto
+
+          # Reason: when the auto-merge completes later, neither --delete-branch nor the repo's
+          # delete-on-merge setting removed the head branch (scan PRs #117 to #125 all kept
+          # theirs). Wait for the merge (bounded, ~15 min), then delete the branch; if the PR
+          # is still open by then, keep the branch for it.
+          for _ in $(seq 1 60); do
+            state=$(gh pr view "$branch" --json state --jq '.state' || echo UNKNOWN)
+            case "$state" in
+              MERGED)
+                gh api -X DELETE "repos/$REPO/git/refs/heads/$branch" > /dev/null 2>&1 \
+                  && echo "deleted merged branch $branch" \
+                  || echo "::warning::could not delete branch $branch (already deleted?)"
+                exit 0
+                ;;
+              CLOSED)
+                echo "::warning::PR for $branch was closed without merging; branch kept"
+                exit 0
+                ;;
+            esac
+            sleep 15
+          done
+          echo "::warning::PR for $branch not merged after 15 minutes; branch kept for the open PR"

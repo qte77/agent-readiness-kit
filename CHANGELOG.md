@@ -18,6 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `.github/dependabot.yml`: version updates once a month instead of once a week, major versions included, one group for
+  npm (root and `worker/`) and one for GitHub Actions. `@types/node` majors are now ignored in `worker/` too
 - `AGENTS.md` is the only agent instruction file: the `CLAUDE.md` file that imported it is removed. Claude Code
   loads `AGENTS.md` by itself from 2.1.277 on, and from 2.1.281 on in sessions with telemetry off
 - Node 24 only: the CI, Pages and scan workflows set up Node 24, and `engines.node` is `>=24.15` (was `>=22`); CONTRIBUTING updated. In the Pages workflow, `pages: write` and `id-token: write` move from the workflow level to the `deploy` job, the only job that uses them. `@types/node` moves from `^22.20.5` to `^24.19.2` to match the runtime, and the Dependabot note that holds back its major updates now names Node 24.

@@ -3,15 +3,13 @@ version: 2
 
 updates:
   - package-ecosystem: "npm"
-    directory: "/"
+    directories: ["/", "/worker"]
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
     groups:
-      npm-minor-patch:
+      npm-deps:
         applies-to: "version-updates"
         patterns: ["*"]
-        update-types: ["minor", "patch"]
       npm-security:
         applies-to: "security-updates"
         patterns: ["*"]
@@ -22,30 +20,14 @@ updates:
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
 
-  - package-ecosystem: "npm"
-    directory: "/worker"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-    groups:
-      worker-npm-minor-patch:
-        applies-to: "version-updates"
-        patterns: ["*"]
-        update-types: ["minor", "patch"]
-      worker-npm-security:
-        applies-to: "security-updates"
-        patterns: ["*"]
-
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "monthly"
     groups:
-      actions-minor-patch:
+      github-actions:
         applies-to: "version-updates"
         patterns: ["*"]
-        update-types: ["minor", "patch"]
       actions-security:
         applies-to: "security-updates"
         patterns: ["*"]

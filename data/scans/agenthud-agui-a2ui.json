@@ -1,7 +1,7 @@
 {
   "propertyId": "agenthud-agui-a2ui",
   "url": "https://qte77.github.io/agenthud-agui-a2ui/",
-  "scannedAt": "2026-12-14T06:23:07.469Z",
+  "scannedAt": "2026-12-21T06:17:43.824Z",
   "findings": [
     {
       "id": "wellKnown.agent-instruction",
@@ -264,7 +264,7 @@
       "evidence": {
         "level": 2,
         "levelName": "Bot-Aware",
-        "scannedAt": "2026-12-14T06:22:22.023Z",
+        "scannedAt": "2026-12-21T06:16:54.605Z",
         "checks": {
           "discoverability": {
             "robotsTxt": {
@@ -286,9 +286,9 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a69b1cf7de5776fd-SEA",
+                      "cf-ray": "a6d4c2a289f7be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "0"
+                      "age": "53"
                     },
                     "bodyPreview": "# Content Signals (contentsignals.org) — how AI systems may use this content.\n# Estate posture: let search engines and AI answer engines\n# index and *cite* this content, but do not train on it. Hand-maintained + code-reviewed\n# on purpose — a managed-robots dashboard toggle has silently dropped such a policy before.\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\n# Answer-engine crawlers that feed *cited* AI answers are explicitly welcome.\nUser-agent: GPTBot\nAllow: ..."
                   },
@@ -348,7 +348,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/xml",
-                      "cf-ray": "a69b1cf7ee5e76fd-SEA",
+                      "cf-ray": "a6d4c2a2aa14be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -367,7 +367,7 @@
                   }
                 }
               ],
-              "durationMs": 78
+              "durationMs": 34
             },
             "linkHeaders": {
               "status": "fail",
@@ -388,7 +388,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf85e8576fd-SEA",
+                      "cf-ray": "a6d4c2a2ea80be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -407,7 +407,7 @@
                   }
                 }
               ],
-              "durationMs": 73
+              "durationMs": 37
             },
             "dnsAid": {
               "status": "fail",
@@ -452,7 +452,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -475,7 +475,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -498,7 +498,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -521,7 +521,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -544,7 +544,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":847,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -567,7 +567,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -590,7 +590,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -614,7 +614,7 @@
                   }
                 }
               ],
-              "durationMs": 2
+              "durationMs": 8
             }
           },
           "contentAccessibility": {
@@ -625,7 +625,9 @@
                 "code": "check.markdownNegotiation.unsupported"
               },
               "details": {
-                "contentType": "text/html; charset=utf-8"
+                "contentType": "text/html; charset=utf-8",
+                "vary": "Accept-Encoding",
+                "retriedWithoutCacheBust": true
               },
               "evidence": [
                 {
@@ -647,8 +649,33 @@
                     "status": 200,
                     "statusText": "OK",
                     "headers": {
-                      "content-type": "text/html; charset=utf-8"
+                      "content-type": "text/html; charset=utf-8",
+                      "vary": "Accept-Encoding"
                     }
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET target page without cache-busting parameter (Accept: text/markdown)",
+                  "request": {
+                    "url": "https://qte77.github.io/agenthud-agui-a2ui/",
+                    "method": "GET",
+                    "headers": {
+                      "accept": "text/markdown",
+                      "cache-control": "no-cache"
+                    }
+                  },
+                  "response": {
+                    "status": 200,
+                    "statusText": "OK",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "vary": "Accept-Encoding"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "Retry without the cache-busting parameter did not return markdown either"
                   }
                 },
                 {
@@ -660,7 +687,7 @@
                   }
                 }
               ],
-              "durationMs": 691
+              "durationMs": 408
             },
             "searchForAgents": {
               "status": "fail",
@@ -700,7 +727,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7ee6076fd-SEA",
+                      "cf-ray": "a6d4c2a2aa13be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -725,9 +752,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7ee6176fd-SEA",
+                      "cf-ray": "a6d4c2a2aa12be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     },
                     "bodyPreview": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n  <head>\r\n    <title>404 - Page not found | Recap on ML</title>\r\n    <!-- Begin Jekyll SEO tag v2.8.0 -->\n<meta name=\"generator\" content=\"Jekyll v3.10.0\" />\n<meta property=\"og:title\" content=\"404 - Page not found\" />\n<meta name=\"author\" content=\"qte77\" />\n<meta property=\"og:locale\" content=\"en\" />\n<meta name=\"description\" content=\"Engineering notes by qte77 on AI agents, agentic dev infrastructure, ML evaluation, GitHub Actions, and lab automation — practical, ..."
                   },
@@ -745,7 +772,7 @@
                   }
                 }
               ],
-              "durationMs": 8
+              "durationMs": 10
             }
           },
           "botAccessControl": {
@@ -1068,6 +1095,141 @@
                       "directive": "allow",
                       "pattern": "/"
                     }
+                  },
+                  {
+                    "userAgent": "amzn-searchbot",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "amzn-user",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "meta-externalfetcher",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "meta-webindexer",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "google-cloudvertexbot",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "mistralai-user",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "duckassistbot",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "omgili",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
+                  },
+                  {
+                    "userAgent": "oai-adsbot",
+                    "effectiveAccess": "allowed",
+                    "ruleSource": "wildcard",
+                    "rules": [
+                      {
+                        "directive": "allow",
+                        "pattern": "/"
+                      }
+                    ],
+                    "matchedRule": {
+                      "directive": "allow",
+                      "pattern": "/"
+                    }
                   }
                 ],
                 "botsFound": [
@@ -1092,9 +1254,9 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a69b1cf7de5776fd-SEA",
+                      "cf-ray": "a6d4c2a289f7be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "0"
+                      "age": "53"
                     },
                     "bodyPreview": "# Content Signals (contentsignals.org) — how AI systems may use this content.\n# Estate posture: let search engines and AI answer engines\n# index and *cite* this content, but do not train on it. Hand-maintained + code-reviewed\n# on purpose — a managed-robots dashboard toggle has silently dropped such a policy before.\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\n# Answer-engine crawlers that feed *cited* AI answers are explicitly welcome.\nUser-agent: GPTBot\nAllow: ..."
                   },
@@ -1153,9 +1315,9 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a69b1cf7de5776fd-SEA",
+                      "cf-ray": "a6d4c2a289f7be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "0"
+                      "age": "53"
                     },
                     "bodyPreview": "# Content Signals (contentsignals.org) — how AI systems may use this content.\n# Estate posture: let search engines and AI answer engines\n# index and *cite* this content, but do not train on it. Hand-maintained + code-reviewed\n# on purpose — a managed-robots dashboard toggle has silently dropped such a policy before.\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\n# Answer-engine crawlers that feed *cited* AI answers are explicitly welcome.\nUser-agent: GPTBot\nAllow: ..."
                   },
@@ -1207,9 +1369,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7ee6376fd-SEA",
+                      "cf-ray": "a6d4c2a2aa1dbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1226,7 +1388,7 @@
                   }
                 }
               ],
-              "durationMs": 7
+              "durationMs": 9
             }
           },
           "discovery": {
@@ -1244,7 +1406,9 @@
                 "linksetEntries": 2,
                 "hasItems": true,
                 "hasNestedCatalogs": false,
-                "correctContentType": false
+                "nestedCatalogCount": 0,
+                "correctContentType": false,
+                "hasProfile": false
               },
               "evidence": [
                 {
@@ -1262,7 +1426,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/octet-stream",
-                      "cf-ray": "a69b1cf81e7376fd-SEA",
+                      "cf-ray": "a6d4c2a2ca51be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1298,7 +1462,7 @@
                   }
                 }
               ],
-              "durationMs": 26
+              "durationMs": 25
             },
             "oauthDiscovery": {
               "status": "fail",
@@ -1319,9 +1483,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7fe6476fd-SEA",
+                      "cf-ray": "a6d4c2a2aa1ebe47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1341,9 +1505,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7fe6776fd-SEA",
+                      "cf-ray": "a6d4c2a2aa21be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "53"
+                      "age": "52"
                     }
                   },
                   "finding": {
@@ -1360,7 +1524,7 @@
                   }
                 }
               ],
-              "durationMs": 15
+              "durationMs": 10
             },
             "oauthProtectedResource": {
               "status": "fail",
@@ -1381,7 +1545,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7fe6a76fd-SEA",
+                      "cf-ray": "a6d4c2a2ba2ebe47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1403,7 +1567,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7fe6876fd-SEA",
+                      "cf-ray": "a6d4c2a2ba2cbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1422,7 +1586,7 @@
                   }
                 }
               ],
-              "durationMs": 87
+              "durationMs": 32
             },
             "authMd": {
               "status": "fail",
@@ -1446,7 +1610,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/markdown; charset=utf-8",
-                      "cf-ray": "a69b1cf7fe6b76fd-SEA",
+                      "cf-ray": "a6d4c2a2ba31be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1474,7 +1638,7 @@
                   }
                 }
               ],
-              "durationMs": 18
+              "durationMs": 15
             },
             "mcpServerCard": {
               "status": "fail",
@@ -1485,17 +1649,70 @@
               "evidence": [
                 {
                   "action": "fetch",
-                  "label": "GET /.well-known/mcp/server-cards.json",
+                  "label": "GET /.well-known/ai-catalog.json",
                   "request": {
-                    "url": "https://qte77.github.io/.well-known/mcp/server-cards.json",
-                    "method": "GET"
+                    "url": "https://qte77.github.io/.well-known/ai-catalog.json",
+                    "method": "GET",
+                    "headers": {
+                      "Accept": "application/ai-catalog+json, application/json"
+                    }
                   },
                   "response": {
                     "status": 404,
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf80e6d76fd-SEA",
+                      "cf-ray": "a6d4c2a2ba35be47-IAD",
+                      "cf-cache-status": "DYNAMIC",
+                      "age": "53"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "/.well-known/ai-catalog.json returned 404; no catalog to discover Server Cards from"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /.well-known/mcp/server-card.json",
+                  "request": {
+                    "url": "https://qte77.github.io/.well-known/mcp/server-card.json",
+                    "method": "GET",
+                    "headers": {
+                      "Accept": "application/mcp-server-card+json, application/json"
+                    }
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "cf-ray": "a6d4c2a2ba39be47-IAD",
+                      "cf-cache-status": "DYNAMIC",
+                      "age": "53"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "negative",
+                    "summary": "/.well-known/mcp/server-card.json returned 404"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /.well-known/mcp/server-cards.json",
+                  "request": {
+                    "url": "https://qte77.github.io/.well-known/mcp/server-cards.json",
+                    "method": "GET",
+                    "headers": {
+                      "Accept": "application/mcp-server-card+json, application/json"
+                    }
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "cf-ray": "a6d4c2a2ba41be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -1510,14 +1727,17 @@
                   "label": "GET /.well-known/mcp.json",
                   "request": {
                     "url": "https://qte77.github.io/.well-known/mcp.json",
-                    "method": "GET"
+                    "method": "GET",
+                    "headers": {
+                      "Accept": "application/mcp-server-card+json, application/json"
+                    }
                   },
                   "response": {
                     "status": 404,
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf80e6f76fd-SEA",
+                      "cf-ray": "a6d4c2a2ba44be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -1528,33 +1748,11 @@
                   }
                 },
                 {
-                  "action": "fetch",
-                  "label": "GET /.well-known/mcp/server-card.json",
-                  "request": {
-                    "url": "https://qte77.github.io/.well-known/mcp/server-card.json",
-                    "method": "GET"
-                  },
-                  "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
-                    "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf80e6c76fd-SEA",
-                      "cf-cache-status": "DYNAMIC",
-                      "age": "54"
-                    }
-                  },
-                  "finding": {
-                    "outcome": "negative",
-                    "summary": "/.well-known/mcp/server-card.json returned 404"
-                  }
-                },
-                {
                   "action": "conclude",
                   "label": "Conclusion",
                   "finding": {
                     "outcome": "negative",
-                    "summary": "MCP Server Card not found at any candidate path"
+                    "summary": "MCP Server Card not found in the AI Catalog or at any legacy path"
                   }
                 }
               ],
@@ -1585,6 +1783,13 @@
                 "hasExtensions": false,
                 "interfaceCount": 1,
                 "transportProtocols": [],
+                "interfaces": [
+                  {
+                    "url": "https://agenthud-api.abizz.dev/a2a",
+                    "protocolBinding": null,
+                    "protocolVersion": null
+                  }
+                ],
                 "serviceUrl": "https://agenthud-api.abizz.dev/a2a",
                 "hasSecurity": false,
                 "inputModes": [
@@ -1609,9 +1814,9 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a69b1cf80e7176fd-SEA",
+                      "cf-ray": "a6d4c2a2ca46be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "0"
+                      "age": "53"
                     },
                     "bodyPreview": "{\"protocolVersion\":\"0.3.0\",\"name\":\"agenthud\",\"description\":\"Renders live A2UI interfaces from natural-language prompts and replays AG-UI event streams. A qte77 agent-native demo — ask it to draw a UI and it returns an A2UI component batch.\",\"version\":\"1.0.0\",\"url\":\"https://agenthud-api.abizz.dev/a2a\",\"preferredTransport\":\"JSONRPC\",\"supportedInterfaces\":[{\"transport\":\"JSONRPC\",\"url\":\"https://agenthud-api.abizz.dev/a2a\"}],\"documentationUrl\":\"https://qte77.github.io/agenthud-agui-a2ui/\",\"provider\":..."
                   },
@@ -1626,6 +1831,14 @@
                   "finding": {
                     "outcome": "positive",
                     "summary": "Valid AgentCard: \"agenthud\", version 1.0.0, 2 skills, 1 interface"
+                  }
+                },
+                {
+                  "action": "validate",
+                  "label": "Check A2A 1.0 required fields",
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "Not blocking: 1 interface missing \"protocolBinding\"; 1 interface missing \"protocolVersion\""
                   }
                 },
                 {
@@ -1645,7 +1858,7 @@
                   }
                 }
               ],
-              "durationMs": 24
+              "durationMs": 21
             },
             "agentSkills": {
               "status": "fail",
@@ -1666,9 +1879,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf81e7276fd-SEA",
+                      "cf-ray": "a6d4c2a2ca4bbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     }
                   },
                   "finding": {
@@ -1688,7 +1901,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf85e8876fd-SEA",
+                      "cf-ray": "a6d4c2a2ea85be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -1707,7 +1920,7 @@
                   }
                 }
               ],
-              "durationMs": 59
+              "durationMs": 42
             },
             "webMcp": {
               "status": "fail",
@@ -1741,7 +1954,7 @@
                   "label": "Check imperative WebMCP API",
                   "finding": {
                     "outcome": "neutral",
-                    "summary": "No tools registered via document.modelContext or navigator.modelContext"
+                    "summary": "No tools registered via window.toolManager, document.modelContext or navigator.modelContext"
                   }
                 },
                 {
@@ -1753,13 +1966,51 @@
                   }
                 }
               ],
-              "durationMs": 4864
+              "durationMs": 3876
             },
             "ard": {
-              "status": "fail",
-              "message": "ARD capability manifest not found",
+              "status": "pass",
+              "message": "ARD capability manifest found with 1 agentic resource",
               "messageRef": {
-                "code": "check.ard.notFound"
+                "code": "check.ard.found",
+                "params": {
+                  "resourceCount": 1
+                }
+              },
+              "details": {
+                "manifestSource": "well-known",
+                "contentType": "application/json; charset=utf-8",
+                "correctMediaType": false,
+                "manifestUrl": "https://qte77.github.io/.well-known/ard.json",
+                "specVersion": null,
+                "hostDisplayName": null,
+                "hostIdentifier": null,
+                "entryCount": 1,
+                "entriesInspected": 1,
+                "validEntryCount": 1,
+                "entryTypes": {
+                  "application/a2a-agent-card+json": 1
+                },
+                "urnConformantCount": 1,
+                "withoutDisplayNameCount": 0,
+                "withTrustManifest": 0,
+                "withRepresentativeQueries": 1,
+                "nestedCatalogCount": 0,
+                "registryEndpointCount": 0,
+                "entryUrls": [
+                  {
+                    "type": "application/a2a-agent-card+json",
+                    "url": "https://qte77.github.io/.well-known/agent-card.json"
+                  }
+                ],
+                "entryUrlCount": 1,
+                "hasCollections": false,
+                "entryIssues": [],
+                "entryIssueCount": 0,
+                "discoveryMechanisms": [
+                  "well-known"
+                ],
+                "searchEndpoints": []
               },
               "evidence": [
                 {
@@ -1772,7 +2023,7 @@
                 },
                 {
                   "action": "parse",
-                  "label": "Extract <link rel=\"ai-catalog\"> from page head",
+                  "label": "Extract rel=\"ai-catalog\" / rel=\"ard\" links from page",
                   "finding": {
                     "outcome": "neutral",
                     "summary": "No catalog links found"
@@ -1785,7 +2036,7 @@
                     "url": "https://qte77.github.io/.well-known/ai-catalog.json",
                     "method": "GET",
                     "headers": {
-                      "Accept": "application/json"
+                      "Accept": "application/ai-catalog+json, application/json"
                     }
                   },
                   "response": {
@@ -1793,14 +2044,64 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7ee5f76fd-SEA",
+                      "cf-ray": "a6d4c2a2aa11be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     }
                   },
                   "finding": {
                     "outcome": "negative",
                     "summary": "Server returned 404 -- ai-catalog.json not found"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /.well-known/ard.json",
+                  "request": {
+                    "url": "https://qte77.github.io/.well-known/ard.json",
+                    "method": "GET",
+                    "headers": {
+                      "Accept": "application/ai-catalog+json, application/json"
+                    }
+                  },
+                  "response": {
+                    "status": 200,
+                    "statusText": "OK",
+                    "headers": {
+                      "content-type": "application/json; charset=utf-8",
+                      "cf-ray": "a6d4c2a2ea81be47-IAD",
+                      "cf-cache-status": "DYNAMIC",
+                      "age": "0"
+                    },
+                    "bodyPreview": "{\"entries\":[{\"identifier\":\"urn:air:qte77.github.io:agenthud\",\"displayName\":\"agenthud\",\"type\":\"application/a2a-agent-card+json\",\"url\":\"https://qte77.github.io/.well-known/agent-card.json\",\"description\":\"Renders live A2UI interfaces from natural-language prompts and validates A2UI message batches, over A2A and MCP.\",\"tags\":[\"a2ui\",\"a2a\",\"mcp\"],\"representativeQueries\":[\"Make a login card with an email field and a submit button.\",\"Check this A2UI message batch for a missing root or dangling componen..."
+                  },
+                  "finding": {
+                    "outcome": "positive",
+                    "summary": "Received 200 with valid JSON response"
+                  }
+                },
+                {
+                  "action": "validate",
+                  "label": "Validate manifest entries",
+                  "finding": {
+                    "outcome": "positive",
+                    "summary": "1 of 1 inspected entry valid; 1 use a conformant urn:air identifier"
+                  }
+                },
+                {
+                  "action": "validate",
+                  "label": "Review manifest envelope",
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "Manifest has no \"specVersion\" (recommended by spec §5.1)"
+                  }
+                },
+                {
+                  "action": "conclude",
+                  "label": "Conclusion",
+                  "finding": {
+                    "outcome": "positive",
+                    "summary": "ARD capability manifest found with 1 agentic resource"
                   }
                 },
                 {
@@ -1819,7 +2120,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -1842,27 +2143,15 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3547,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
                     "summary": "No SRV answers (NOERROR)"
                   }
-                },
-                {
-                  "action": "conclude",
-                  "label": "Conclusion",
-                  "finding": {
-                    "outcome": "negative",
-                    "summary": "ARD capability manifest not found"
-                  }
                 }
               ],
-              "details": {
-                "discoveryMechanisms": [],
-                "searchEndpoints": []
-              },
-              "durationMs": 9
+              "durationMs": 38
             },
             "personalAgentProtocol": {
               "status": "fail",
@@ -1890,9 +2179,9 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf7de5876fd-SEA",
+                      "cf-ray": "a6d4c2a289f8be47-IAD",
                       "cf-cache-status": "DYNAMIC",
-                      "age": "54"
+                      "age": "53"
                     }
                   }
                 },
@@ -1905,7 +2194,7 @@
                   }
                 }
               ],
-              "durationMs": 7
+              "durationMs": 10
             }
           },
           "commerce": {
@@ -1934,7 +2223,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf82e7776fd-SEA",
+                      "cf-ray": "a6d4c2a2ca5dbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1942,28 +2231,6 @@
                   "finding": {
                     "outcome": "neutral",
                     "summary": "/agenthud-agui-a2ui/ returned 200 (not 402)"
-                  }
-                },
-                {
-                  "action": "fetch",
-                  "label": "GET /api",
-                  "request": {
-                    "url": "https://qte77.github.io/api",
-                    "method": "GET"
-                  },
-                  "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
-                    "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf82e7976fd-SEA",
-                      "cf-cache-status": "DYNAMIC",
-                      "age": "53"
-                    }
-                  },
-                  "finding": {
-                    "outcome": "neutral",
-                    "summary": "/api returned 404 (not 402)"
                   }
                 },
                 {
@@ -1978,7 +2245,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf83e7a76fd-SEA",
+                      "cf-ray": "a6d4c2a2da6cbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -1986,6 +2253,28 @@
                   "finding": {
                     "outcome": "neutral",
                     "summary": "/api/v1 returned 404 (not 402)"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /api",
+                  "request": {
+                    "url": "https://qte77.github.io/api",
+                    "method": "GET"
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "cf-ray": "a6d4c2a2da65be47-IAD",
+                      "cf-cache-status": "DYNAMIC",
+                      "age": "53"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "/api returned 404 (not 402)"
                   }
                 },
                 {
@@ -2000,7 +2289,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf82e7876fd-SEA",
+                      "cf-ray": "a6d4c2a2da61be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2012,31 +2301,23 @@
                 },
                 {
                   "action": "fetch",
-                  "label": "GET /platform/v2/x402/discovery/resources",
+                  "label": "GET /platform/v2/x402/discovery/search",
                   "request": {
-                    "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=500",
+                    "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/search?query=https%3A%2F%2Fqte77.github.io",
                     "method": "GET"
                   },
                   "response": {
-                    "status": 200,
-                    "statusText": "OK",
+                    "status": 429,
+                    "statusText": "Too Many Requests",
                     "headers": {
-                      "content-type": "application/json",
-                      "cf-ray": "a69b1cf81e7676fd-SEA",
+                      "content-length": "0",
+                      "cf-ray": "a6d4c2a2ca55be47-IAD",
                       "cf-cache-status": "DYNAMIC"
                     }
-                  }
-                },
-                {
-                  "action": "fetch",
-                  "label": "GET Bazaar discovery API",
-                  "request": {
-                    "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=500",
-                    "method": "GET"
                   },
                   "finding": {
                     "outcome": "negative",
-                    "summary": "Network error querying Bazaar API"
+                    "summary": "Bazaar API returned 429"
                   }
                 },
                 {
@@ -2048,7 +2329,7 @@
                   }
                 }
               ],
-              "durationMs": 453
+              "durationMs": 53
             },
             "mpp": {
               "status": "neutral",
@@ -2075,7 +2356,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a69b1cf84e8076fd-SEA",
+                      "cf-ray": "a6d4c2a2da78be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2094,7 +2375,7 @@
                   }
                 }
               ],
-              "durationMs": 56
+              "durationMs": 35
             },
             "ucp": {
               "status": "neutral",
@@ -2121,7 +2402,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf81e7476fd-SEA",
+                      "cf-ray": "a6d4c2a2ca54be47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -2140,7 +2421,7 @@
                   }
                 }
               ],
-              "durationMs": 29
+              "durationMs": 26
             },
             "acp": {
               "status": "neutral",
@@ -2167,7 +2448,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a69b1cf84e8276fd-SEA",
+                      "cf-ray": "a6d4c2a2da7bbe47-IAD",
                       "cf-cache-status": "DYNAMIC",
                       "age": "53"
                     }
@@ -2186,7 +2467,7 @@
                   }
                 }
               ],
-              "durationMs": 57
+              "durationMs": 38
             },
             "ap2": {
               "status": "neutral",
@@ -2276,7 +2557,7 @@
         "score": 0,
         "maxScore": 1,
         "details": "No /.well-known/ai-catalog.json - the AI Catalog Standard's discovery path. Bonus only; a catalog at /.well-known/ard.json is scored by the ARD discovery check.",
-        "recommendation": "Serve a valid catalog at /.well-known/ai-catalog.json - the AI Catalog Standard's own discovery path - so consumers following that spec (see https://ai-catalog.io/) also find you. The entries can match those in /.well-known/ard.json, with two differences: this standard's document also needs \"specVersion\": \"1.0\" at the top level, and it has no single trustManifest field. Trust metadata goes in a trustManifests array: each manifest names its contributor (an absolute URI) and carries real evidence such as a signature, attestations or provenance, and an entry can carry several; leave the array out when you have none."
+        "recommendation": "Serve a valid catalog at /.well-known/ai-catalog.json - the AI Catalog Standard's own discovery path - so consumers following that spec (see https://ai-catalog.io/) also find you. The entries can match those in /.well-known/ard.json, with two differences: this standard's document also needs a top-level \"specVersion\" naming the version of the standard you implement (\"0.9\" for the current release candidate), and it has no single trustManifest field. Trust metadata goes in a trustManifests array: each manifest names its contributor (an absolute URI) and carries real evidence such as a signature, attestations or provenance, and an entry can carry several; leave the array out when you have none."
       },
       {
         "id": "ard-entries-valid",
@@ -2284,7 +2565,7 @@
         "score": 2,
         "maxScore": 2,
         "details": "All 1 entries valid with domain-anchored urn:air identifiers (catalog at /.well-known/ard.json)",
-        "recommendation": "Make every catalog entry fully valid: a domain-anchored urn:air identifier, a displayName, a media type, and exactly one of url or data. Applies to the catalog at /.well-known/ard.json, behind a rel=\"ard\" link, or at the legacy /.well-known/ai-catalog.json."
+        "recommendation": "Make every catalog entry fully valid: a domain-anchored urn:air identifier written as urn:air:<publisher>:<name>[:<kind>] (at most three parts after urn:air:), a displayName, a media type, and exactly one of url or data. Applies to the catalog at /.well-known/ard.json, behind a rel=\"ard\" link, or at the legacy /.well-known/ai-catalog.json."
       },
       {
         "id": "ard-trust-manifest",
@@ -3142,7 +3423,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-w9g8iwcm correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
+        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-8cmiu3uz correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
         "recommendation": "Keep the correct HTTP 404 status. The remaining requirement is a Markdown error body when agents request Accept: text/markdown. Include at least 20 characters explaining the error and a link to your docs, sitemap, or llms.txt. Verify with `curl -sS -L -i -H 'Accept: text/markdown' https://yourdomain.com/some-path-that-does-not-exist`. Check both the final 404 status and the Markdown body with Content-Type: text/markdown. Checking the status alone does not verify the missing requirement."
       },
       {

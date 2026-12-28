@@ -1,7 +1,7 @@
 {
   "propertyId": "qte77-github-io",
   "url": "https://qte77.github.io",
-  "scannedAt": "2026-12-21T06:16:48.821Z",
+  "scannedAt": "2026-12-28T15:40:25.975Z",
   "findings": [
     {
       "id": "wellKnown.agent-instruction",
@@ -264,7 +264,7 @@
       "evidence": {
         "level": 2,
         "levelName": "Bot-Aware",
-        "scannedAt": "2026-12-21T06:16:02.423Z",
+        "scannedAt": "2026-12-28T15:39:38.497Z",
         "checks": {
           "discoverability": {
             "robotsTxt": {
@@ -286,7 +286,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a6d4c1599c8ee98e-IAD",
+                      "cf-ray": "a711a894ee88f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -348,7 +348,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/xml",
-                      "cf-ray": "a6d4c159bcd6e98e-IAD",
+                      "cf-ray": "a711a8952eb9f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -367,7 +367,7 @@
                   }
                 }
               ],
-              "durationMs": 31
+              "durationMs": 61
             },
             "linkHeaders": {
               "status": "fail",
@@ -388,7 +388,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c15a1d7de98e-IAD",
+                      "cf-ray": "a711a895cf75f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -407,7 +407,7 @@
                   }
                 }
               ],
-              "durationMs": 64
+              "durationMs": 102
             },
             "dnsAid": {
               "status": "fail",
@@ -452,7 +452,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -475,7 +475,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -498,7 +498,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":64}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -521,7 +521,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -567,7 +567,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.qte77.github.io\",\"type\":65}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -687,7 +687,7 @@
                   }
                 }
               ],
-              "durationMs": 441
+              "durationMs": 311
             },
             "searchForAgents": {
               "status": "fail",
@@ -727,7 +727,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159bcc8e98e-IAD",
+                      "cf-ray": "a711a8952eb4f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -752,7 +752,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159bcc9e98e-IAD",
+                      "cf-ray": "a711a8952eb3f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -772,7 +772,7 @@
                   }
                 }
               ],
-              "durationMs": 25
+              "durationMs": 40
             }
           },
           "botAccessControl": {
@@ -1254,7 +1254,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a6d4c1599c8ee98e-IAD",
+                      "cf-ray": "a711a894ee88f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1315,7 +1315,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
-                      "cf-ray": "a6d4c1599c8ee98e-IAD",
+                      "cf-ray": "a711a894ee88f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1369,7 +1369,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159bcd7e98e-IAD",
+                      "cf-ray": "a711a8952ebaf099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1388,7 +1388,7 @@
                   }
                 }
               ],
-              "durationMs": 10
+              "durationMs": 12
             }
           },
           "discovery": {
@@ -1426,7 +1426,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/octet-stream",
-                      "cf-ray": "a6d4c159ed33e98e-IAD",
+                      "cf-ray": "a711a8957f1df099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1462,7 +1462,7 @@
                   }
                 }
               ],
-              "durationMs": 35
+              "durationMs": 61
             },
             "oauthDiscovery": {
               "status": "fail",
@@ -1483,7 +1483,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159bcd8e98e-IAD",
+                      "cf-ray": "a711a8952ec4f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1505,7 +1505,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159cce6e98e-IAD",
+                      "cf-ray": "a711a8953ec9f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1524,7 +1524,7 @@
                   }
                 }
               ],
-              "durationMs": 483
+              "durationMs": 54
             },
             "oauthProtectedResource": {
               "status": "fail",
@@ -1545,7 +1545,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159cceee98e-IAD",
+                      "cf-ray": "a711a8953edbf099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1567,7 +1567,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159dcfbe98e-IAD",
+                      "cf-ray": "a711a8954ee0f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1586,7 +1586,7 @@
                   }
                 }
               ],
-              "durationMs": 21
+              "durationMs": 30
             },
             "authMd": {
               "status": "fail",
@@ -1610,7 +1610,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/markdown; charset=utf-8",
-                      "cf-ray": "a6d4c159dd0ae98e-IAD",
+                      "cf-ray": "a711a8954eeaf099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1638,7 +1638,7 @@
                   }
                 }
               ],
-              "durationMs": 25
+              "durationMs": 30
             },
             "mcpServerCard": {
               "status": "fail",
@@ -1662,7 +1662,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159dd0fe98e-IAD",
+                      "cf-ray": "a711a8955ef2f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1687,7 +1687,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159dd15e98e-IAD",
+                      "cf-ray": "a711a8955ef5f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1712,7 +1712,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159ed1ce98e-IAD",
+                      "cf-ray": "a711a8955f02f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1737,7 +1737,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159ed1de98e-IAD",
+                      "cf-ray": "a711a8956f04f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1756,7 +1756,7 @@
                   }
                 }
               ],
-              "durationMs": 44
+              "durationMs": 99
             },
             "a2aAgentCard": {
               "status": "pass",
@@ -1814,7 +1814,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a6d4c159ed1ee98e-IAD",
+                      "cf-ray": "a711a8957f0ef099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -1858,7 +1858,7 @@
                   }
                 }
               ],
-              "durationMs": 34
+              "durationMs": 54
             },
             "agentSkills": {
               "status": "fail",
@@ -1879,7 +1879,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159ed23e98e-IAD",
+                      "cf-ray": "a711a8957f0ff099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1901,7 +1901,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c15a2d96e98e-IAD",
+                      "cf-ray": "a711a895cf81f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -1920,7 +1920,7 @@
                   }
                 }
               ],
-              "durationMs": 82
+              "durationMs": 152
             },
             "webMcp": {
               "status": "fail",
@@ -1966,7 +1966,7 @@
                   }
                 }
               ],
-              "durationMs": 4346
+              "durationMs": 3547
             },
             "ard": {
               "status": "pass",
@@ -2044,7 +2044,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159bccae98e-IAD",
+                      "cf-ray": "a711a8952eb1f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2069,7 +2069,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a6d4c15a2d8be98e-IAD",
+                      "cf-ray": "a711a895cf79f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     },
@@ -2120,7 +2120,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.qte77.github.io\",\"type\":16}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -2143,7 +2143,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":900,\"data\":\"ns-1622.awsdns-10.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400\"}]}"
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":false,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.qte77.github.io\",\"type\":33}],\"Authority\":[{\"name\":\"github.io\",\"type\":6,\"TTL\":3600,\"data\":\"dns1.p05.nsone.net. hostmaster.nsone.net. 1647625169 43200 7200 1209600 3600\"}]}"
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -2151,7 +2151,7 @@
                   }
                 }
               ],
-              "durationMs": 110
+              "durationMs": 108
             },
             "personalAgentProtocol": {
               "status": "fail",
@@ -2179,7 +2179,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c1599c8de98e-IAD",
+                      "cf-ray": "a711a894ee84f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2194,7 +2194,7 @@
                   }
                 }
               ],
-              "durationMs": 21
+              "durationMs": 40
             }
           },
           "commerce": {
@@ -2223,7 +2223,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159fd40e98e-IAD",
+                      "cf-ray": "a711a8958f32f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2245,7 +2245,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c15a0d58e98e-IAD",
+                      "cf-ray": "a711a8958f3ff099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2267,7 +2267,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159fd50e98e-IAD",
+                      "cf-ray": "a711a8958f33f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2290,7 +2290,7 @@
                     "headers": {
                       "content-type": "application/json",
                       "content-length": "121",
-                      "cf-ray": "a6d4c159fd3ee98e-IAD",
+                      "cf-ray": "a711a8957f25f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2308,7 +2308,7 @@
                   }
                 }
               ],
-              "durationMs": 787
+              "durationMs": 254
             },
             "mpp": {
               "status": "neutral",
@@ -2335,7 +2335,7 @@
                     "statusText": "OK",
                     "headers": {
                       "content-type": "application/json; charset=utf-8",
-                      "cf-ray": "a6d4c15a0d59e98e-IAD",
+                      "cf-ray": "a711a895bf6cf099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2354,7 +2354,7 @@
                   }
                 }
               ],
-              "durationMs": 49
+              "durationMs": 97
             },
             "ucp": {
               "status": "neutral",
@@ -2381,7 +2381,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c159ed36e98e-IAD",
+                      "cf-ray": "a711a8957f21f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2400,7 +2400,7 @@
                   }
                 }
               ],
-              "durationMs": 55
+              "durationMs": 98
             },
             "acp": {
               "status": "neutral",
@@ -2427,7 +2427,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c15a0d6ae98e-IAD",
+                      "cf-ray": "a711a895cf72f099-DFW",
                       "cf-cache-status": "DYNAMIC",
                       "age": "0"
                     }
@@ -2446,7 +2446,7 @@
                   }
                 }
               ],
-              "durationMs": 78
+              "durationMs": 139
             },
             "ap2": {
               "status": "neutral",
@@ -2678,7 +2678,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "61 official skills published on skills.sh - 147 total installs (skills.sh/qte77)",
+        "details": "61 official skills published on skills.sh - 149 total installs (skills.sh/qte77)",
         "recommendation": "Publish agent skills on skills.sh so AI agents can discover your product's capabilities. Create a SKILL.md in your GitHub repo and register it with 'npx skills add'. See skills.sh/docs."
       },
       {
@@ -2782,7 +2782,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "Skills.sh presence exists but limited - 147 installs (goal: 200+)",
+        "details": "Skills.sh presence exists but limited - 149 installs (goal: 200+)",
         "recommendation": "Expand your skills.sh presence with multiple skill repos covering different use cases. Add descriptive skill names, clear SKILL.md files, and organize by capability area."
       },
       {
@@ -3402,7 +3402,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-g0tfrdy7 correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
+        "details": "The nonexistent path https://qte77.github.io/__ora-404-probe-3f4pujfj correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
         "recommendation": "Keep the correct HTTP 404 status. The remaining requirement is a Markdown error body when agents request Accept: text/markdown. Include at least 20 characters explaining the error and a link to your docs, sitemap, or llms.txt. Verify with `curl -sS -L -i -H 'Accept: text/markdown' https://yourdomain.com/some-path-that-does-not-exist`. Check both the final 404 status and the Markdown body with Content-Type: text/markdown. Checking the status alone does not verify the missing requirement."
       },
       {

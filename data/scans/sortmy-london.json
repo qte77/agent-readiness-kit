@@ -1,7 +1,7 @@
 {
   "propertyId": "sortmy-london",
   "url": "https://sortmy.london",
-  "scannedAt": "2026-12-21T06:18:37.806Z",
+  "scannedAt": "2026-12-28T15:42:12.583Z",
   "findings": [
     {
       "id": "wellKnown.agent-instruction",
@@ -269,7 +269,7 @@
       "evidence": {
         "level": 2,
         "levelName": "Bot-Aware",
-        "scannedAt": "2026-12-21T06:17:49.708Z",
+        "scannedAt": "2026-12-28T15:41:28.099Z",
         "checks": {
           "discoverability": {
             "robotsTxt": {
@@ -292,7 +292,7 @@
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
                       "content-length": "3391",
-                      "cf-ray": "a6d4c3fb192ee98e-IAD",
+                      "cf-ray": "a711ab304f67f099-DFW",
                       "cf-cache-status": "REVALIDATED"
                     },
                     "bodyPreview": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the correspon..."
@@ -354,7 +354,7 @@
                     "headers": {
                       "content-type": "application/xml",
                       "content-length": "461",
-                      "cf-ray": "a6d4c3fb5987e98e-IAD",
+                      "cf-ray": "a711ab30afc9f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -372,7 +372,7 @@
                   }
                 }
               ],
-              "durationMs": 64
+              "durationMs": 53
             },
             "linkHeaders": {
               "status": "pass",
@@ -427,7 +427,7 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "link": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\"",
-                      "cf-ray": "a6d4c3fd8cc1e98e-IAD",
+                      "cf-ray": "a711ab31b8e3f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -461,7 +461,7 @@
                   }
                 }
               ],
-              "durationMs": 375
+              "durationMs": 264
             },
             "dnsAid": {
               "status": "fail",
@@ -506,7 +506,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. ZVkTeWOc1gLEKbThHuTXYpQFI1EtUFoaQQQIQdYac4wS1X621wQvLn+tleCpexbk+Qg14lWbJztAOY4tOtloEA==\"},{\"name\":\"_index._agents.s..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. qzs8iwfkwizgIA7cqgH3RySnNwZ8qn1sTq/nqRU83bWMNw73z7xZE0BfbXKMCgGvTX2VDaEbftMXFAYbNLVdnQ==\"},{\"name\":\"_index._agents.s..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -529,7 +529,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. FO3YqyTE6aEyrcvArEc81mkxGSr6+ZzFY6ZRNk/BWsS8ZJP46qTZCY2uVDNPMfi9q3CMW3LuY1knng4IHCa91g==\"},{\"name\":\"_index._agents.s..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. nFXhAm7CR4hqHmRrSsXsJDQGEwqz+86sV51q3cmo6ot6iZp4uGjnp8Vj4HuzeaavfimGAfVUZlQkUlnFHGtHgw==\"},{\"name\":\"_index._agents.s..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -552,7 +552,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. KiISdJPCqqWxnfRMb0b6it6IXfahK8Fo0F/NYWPjtaoeWe2NTacjwiIBqadDaXaz4F08VqzcDxCOnwyOpp0LLQ==\"},{\"name\":\"_a2a._agents.sortm..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. hpcUzDQ3gWrRI+wrJL3fMRT6vbRQskPrOn0Bi6QbhhQms+vE4WbhPKzPRrkEFv/lulneQvZ73jipj9CwqiYYdQ==\"},{\"name\":\"_a2a._agents.sortm..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -575,7 +575,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. O2SY36aRokcFg5bhZQI8BGZ5CHzTQc9/dwOp4tqwDvmc8GIR6GjlxT+ifVk4ML342lfYW6A44DO5R/M1hgU5Fg==\"},{\"name\":\"_a2a._agents.sortm..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_a2a._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. A8vxsrkkVdD61m2cxy4UGxZ210fCCuRFdOo5nKagAsM+vBzl6TlLlXad0hjFUuwJ2XVmCgo4J2ai7ecxZ3oNEA==\"},{\"name\":\"_a2a._agents.sortm..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -598,7 +598,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. ze4d2hRGp7I20SE7bNScHYnLNMFUvNm7anT2BYcQqhBnUpR6lYCsroyn6EoViMpD1C3OgcaqNgCZzUOKr/LVWg==\"},{\"name\":\"_mcp._agents.sortm..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.sortmy.london\",\"type\":64}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. PkWcRhrg8WDv4x7D4RW46zBoPwO/AEtfVncjdiss8cA/wLRQ79m1kmNV7gDkhoBYIlqKKOqtS74AOmPQ1Y/qDA==\"},{\"name\":\"_mcp._agents.sortm..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -621,7 +621,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. UOxws8VxCDdI6aJ/H7a3Hj3e9U19cyTHEUkf3Q6I1p0MtXjS7ocXe9E2bk6rQgd7MV3dHGCWS1jb8MNpypEfIA==\"},{\"name\":\"_mcp._agents.sortm..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_mcp._agents.sortmy.london\",\"type\":65}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. WYUdZadXoIOX784WLCNua+5Kblnv1SRl3toBwZxI9p4rnwFDuXfAWixpOSLLOvIbVkv0kTXxT99wlSRXlYUOyA==\"},{\"name\":\"_mcp._agents.sortm..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -644,7 +644,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":16}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. PPBDDOJTEymXoz2YVCA4eahrjXHYscaWJSSdDjdjZbwJV/7aOp1PLE1GaNdaX656UtWKj8hO60wYj1OgDZO8mA==\"},{\"name\":\"_index._agents.s..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_index._agents.sortmy.london\",\"type\":16}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. DdbAdmXeqzkHnK8pKTXq2vKACAdR1gcEa88AhzGmPe7suzYHod42jeyr3fJFEPll9H/BkKDA5OYFyA/Jrcp65Q==\"},{\"name\":\"_index._agents.s..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -668,7 +668,7 @@
                   }
                 }
               ],
-              "durationMs": 13
+              "durationMs": 90
             }
           },
           "contentAccessibility": {
@@ -705,7 +705,7 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "vary": "accept-encoding",
-                      "cf-ray": "a6d4c3fd9edd541a-IAD"
+                      "cf-ray": "a711ab3bed99d039-SJC"
                     }
                   }
                 },
@@ -726,7 +726,7 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "vary": "accept-encoding",
-                      "cf-ray": "a6d4c3fe6fbb541a-IAD"
+                      "cf-ray": "a711ab3f8f6ed039-SJC"
                     }
                   },
                   "finding": {
@@ -743,7 +743,7 @@
                   }
                 }
               ],
-              "durationMs": 339
+              "durationMs": 1300
             },
             "searchForAgents": {
               "status": "fail",
@@ -784,7 +784,7 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "link": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\"",
-                      "cf-ray": "a6d4c3fb597be98e-IAD",
+                      "cf-ray": "a711ab30afc3f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -808,7 +808,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb597de98e-IAD",
+                      "cf-ray": "a711ab30afc4f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     },
                     "bodyPreview": "<!doctype html>\n<!-- Presence of this file turns OFF Cloudflare Pages' SPA fallback: a missing asset now returns a\n     REAL 404 instead of index.html — which our /assets/* immutable Cache-Control once stamped into\n     the edge cache as year-long HTML during a deploy-propagation window (see AGENT_LEARNINGS:\n     \"Pages SPA fallback + immutable /assets/*\"). Safe here: the app is single-route (query params\n     only), so no path-based deep link relies on the fallback. -->\n<html lang=\"en\">\n  <head..."
@@ -827,7 +827,7 @@
                   }
                 }
               ],
-              "durationMs": 55
+              "durationMs": 58
             }
           },
           "botAccessControl": {
@@ -1356,7 +1356,7 @@
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
                       "content-length": "3391",
-                      "cf-ray": "a6d4c3fb192ee98e-IAD",
+                      "cf-ray": "a711ab304f67f099-DFW",
                       "cf-cache-status": "REVALIDATED"
                     },
                     "bodyPreview": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the correspon..."
@@ -1422,7 +1422,7 @@
                     "headers": {
                       "content-type": "text/plain; charset=utf-8",
                       "content-length": "3391",
-                      "cf-ray": "a6d4c3fb192ee98e-IAD",
+                      "cf-ray": "a711ab304f67f099-DFW",
                       "cf-cache-status": "REVALIDATED"
                     },
                     "bodyPreview": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the correspon..."
@@ -1475,7 +1475,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb5989e98e-IAD",
+                      "cf-ray": "a711ab30afcbf099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1493,7 +1493,7 @@
                   }
                 }
               ],
-              "durationMs": 38
+              "durationMs": 39
             }
           },
           "discovery": {
@@ -1532,7 +1532,7 @@
                     "headers": {
                       "content-type": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\"",
                       "content-length": "529",
-                      "cf-ray": "a6d4c3fc7af0e98e-IAD",
+                      "cf-ray": "a711ab315886f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     },
                     "bodyPreview": "{\"linkset\":[{\"anchor\":\"https://sortmy.london/\",\"service-desc\":[{\"href\":\"https://sortmy.london/openapi.json\",\"type\":\"application/json\"}],\"item\":[{\"href\":\"https://sortmy.london/api/run\",\"title\":\"Run a civic-lookup workflow (POST, text/event-stream response)\"},{\"href\":\"https://sortmy.london/api/freshness\",\"title\":\"Corpus freshness and row counts (GET, application/json)\"}]}]}"
@@ -1567,7 +1567,7 @@
                   }
                 }
               ],
-              "durationMs": 201
+              "durationMs": 136
             },
             "oauthDiscovery": {
               "status": "fail",
@@ -1588,7 +1588,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb99cde98e-IAD",
+                      "cf-ray": "a711ab30e80af099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1609,7 +1609,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb89cbe98e-IAD",
+                      "cf-ray": "a711ab30cfe9f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1627,7 +1627,7 @@
                   }
                 }
               ],
-              "durationMs": 85
+              "durationMs": 100
             },
             "oauthProtectedResource": {
               "status": "fail",
@@ -1636,6 +1636,27 @@
                 "code": "check.oauthProtectedResource.notFound"
               },
               "evidence": [
+                {
+                  "action": "fetch",
+                  "label": "GET /.well-known/oauth-protected-resource",
+                  "request": {
+                    "url": "https://sortmy.london/.well-known/oauth-protected-resource",
+                    "method": "GET"
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/html; charset=utf-8",
+                      "cf-ray": "a711ab30f829f099-DFW",
+                      "cf-cache-status": "DYNAMIC"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "negative",
+                    "summary": "Returned 404"
+                  }
+                },
                 {
                   "action": "fetch",
                   "label": "GET /",
@@ -1649,34 +1670,13 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "link": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\"",
-                      "cf-ray": "a6d4c3fbb9ffe98e-IAD",
+                      "cf-ray": "a711ab30f82cf099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
                   "finding": {
                     "outcome": "neutral",
                     "summary": "Target resource returned 200 (no WWW-Authenticate header)"
-                  }
-                },
-                {
-                  "action": "fetch",
-                  "label": "GET /.well-known/oauth-protected-resource",
-                  "request": {
-                    "url": "https://sortmy.london/.well-known/oauth-protected-resource",
-                    "method": "GET"
-                  },
-                  "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
-                    "headers": {
-                      "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fba9f1e98e-IAD",
-                      "cf-cache-status": "DYNAMIC"
-                    }
-                  },
-                  "finding": {
-                    "outcome": "negative",
-                    "summary": "Returned 404"
                   }
                 },
                 {
@@ -1688,7 +1688,7 @@
                   }
                 }
               ],
-              "durationMs": 594
+              "durationMs": 110
             },
             "authMd": {
               "status": "fail",
@@ -1713,7 +1713,7 @@
                     "headers": {
                       "content-type": "text/markdown; charset=utf-8",
                       "content-length": "1441",
-                      "cf-ray": "a6d4c3fbba04e98e-IAD",
+                      "cf-ray": "a711ab310830f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     },
                     "bodyPreview": "# Authentication\n\nsortmy.london's API requires **no authentication**. There is no login, no account, no API key\nto request, and no OAuth flow anywhere on this site — this file exists to say so plainly, per\nthe [auth.md convention](https://workos.com/auth-md), rather than leave agents guessing.\n\n## What actually gates access\n\n- **Per-IP rate limiting** on `POST /api/run` (see `/openapi.json`) — excess requests get a\n  `429`. There is no way to authenticate for a higher limit; the limit is the sam..."
@@ -1740,7 +1740,7 @@
                   }
                 }
               ],
-              "durationMs": 117
+              "durationMs": 109
             },
             "mcpServerCard": {
               "status": "pass",
@@ -1789,7 +1789,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fbca13e98e-IAD",
+                      "cf-ray": "a711ab310834f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1814,7 +1814,7 @@
                     "headers": {
                       "content-type": "application/json",
                       "content-length": "2396",
-                      "cf-ray": "a6d4c3fbea35e98e-IAD",
+                      "cf-ray": "a711ab31184df099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1838,7 +1838,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fc1a69e98e-IAD",
+                      "cf-ray": "a711ab313863f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1862,7 +1862,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fc1a6ce98e-IAD",
+                      "cf-ray": "a711ab31386bf099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1896,7 +1896,7 @@
                   }
                 }
               ],
-              "durationMs": 172
+              "durationMs": 140
             },
             "a2aAgentCard": {
               "status": "fail",
@@ -1917,7 +1917,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fc2a8ce98e-IAD",
+                      "cf-ray": "a711ab314878f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -1935,7 +1935,7 @@
                   }
                 }
               ],
-              "durationMs": 163
+              "durationMs": 131
             },
             "agentSkills": {
               "status": "pass",
@@ -1962,7 +1962,7 @@
                     "headers": {
                       "content-type": "application/json",
                       "content-length": "3221",
-                      "cf-ray": "a6d4c3fc6adfe98e-IAD",
+                      "cf-ray": "a711ab31487df099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2004,7 +2004,7 @@
                   }
                 }
               ],
-              "durationMs": 193
+              "durationMs": 132
             },
             "webMcp": {
               "status": "fail",
@@ -2050,7 +2050,7 @@
                   }
                 }
               ],
-              "durationMs": 3973
+              "durationMs": 5273
             },
             "ard": {
               "status": "fail",
@@ -2090,7 +2090,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb5979e98e-IAD",
+                      "cf-ray": "a711ab30afc0f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2114,7 +2114,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fdacdde98e-IAD",
+                      "cf-ray": "a711ab31b8e5f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2139,7 +2139,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.sortmy.london\",\"type\":16}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. Ii3n7ro9eZRp5ly021/uj2pmAfDSw6c9oWSLQmEk05TsG4RYHaatEZZBqS+Mp8GF87di0o4TBbM6+0Se4d7YVA==\"},{\"name\":\"_catalog._agen..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_catalog._agents.sortmy.london\",\"type\":16}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. ZeJejO4Cpo0O/Q1376wR8BkBqexrOF1nEtrH2pBF62P51MDsaMlNOYKroK+U34WPhZ/ADaW+Z4RE2R+05134HQ==\"},{\"name\":\"_catalog._agen..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -2162,7 +2162,7 @@
                     "headers": {
                       "content-type": "application/dns-json"
                     },
-                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.sortmy.london\",\"type\":33}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1797923865 1797743865 34505 sortmy.london. wy8sJ6N2eVIjHmv9OmABIvTIn0ChI+c7b7yRt7uHtlm2/hKDvJCzQYwTKYEtg8xRsshR3th1LCnHLKEvTmTkTQ==\"},{\"name\":\"_search._agents..."
+                    "bodyPreview": "{\"Status\":0,\"TC\":false,\"RD\":true,\"RA\":true,\"AD\":true,\"CD\":false,\"Question\":[{\"name\":\"_search._agents.sortmy.london\",\"type\":33}],\"Authority\":[{\"name\":\"sortmy.london\",\"type\":6,\"TTL\":1800,\"data\":\"cullen.ns.cloudflare.com. dns.cloudflare.com. 2422799370 10000 2400 604800 1800\"},{\"name\":\"sortmy.london\",\"type\":46,\"TTL\":1800,\"data\":\"SOA 13 2 1800 1798562481 1798382481 34505 sortmy.london. UpW7rBdOfRG+uw0KoJz7ExdH1sO2nfAEBZmdrtWkqiGQJiZt+PRCU6aNZDXNQPlu+oTK3/lhte1GlHfIGQpunw==\"},{\"name\":\"_search._agents..."
                   },
                   "finding": {
                     "outcome": "neutral",
@@ -2182,7 +2182,7 @@
                 "discoveryMechanisms": [],
                 "searchEndpoints": []
               },
-              "durationMs": 592
+              "durationMs": 205
             },
             "personalAgentProtocol": {
               "status": "fail",
@@ -2210,7 +2210,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fb192ce98e-IAD",
+                      "cf-ray": "a711ab304f66f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   }
@@ -2224,7 +2224,7 @@
                   }
                 }
               ],
-              "durationMs": 226
+              "durationMs": 157
             }
           },
           "commerce": {
@@ -2253,34 +2253,13 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fcab37e98e-IAD",
+                      "cf-ray": "a711ab3188b6f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
                   "finding": {
                     "outcome": "neutral",
                     "summary": "/api returned 404 (not 402)"
-                  }
-                },
-                {
-                  "action": "fetch",
-                  "label": "GET /api/v1",
-                  "request": {
-                    "url": "https://sortmy.london/api/v1",
-                    "method": "GET"
-                  },
-                  "response": {
-                    "status": 404,
-                    "statusText": "Not Found",
-                    "headers": {
-                      "content-type": "text/plain;charset=UTF-8",
-                      "content-length": "9",
-                      "cf-ray": "a6d4c3fceb8be98e-IAD"
-                    }
-                  },
-                  "finding": {
-                    "outcome": "neutral",
-                    "summary": "/api/v1 returned 404 (not 402)"
                   }
                 },
                 {
@@ -2296,13 +2275,34 @@
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
                       "link": "</sitemap.xml>; rel=\"sitemap\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\"",
-                      "cf-ray": "a6d4c3fc9b26e98e-IAD",
+                      "cf-ray": "a711ab3178b5f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
                   "finding": {
                     "outcome": "neutral",
                     "summary": "/ returned 200 (not 402)"
+                  }
+                },
+                {
+                  "action": "fetch",
+                  "label": "GET /api/v1",
+                  "request": {
+                    "url": "https://sortmy.london/api/v1",
+                    "method": "GET"
+                  },
+                  "response": {
+                    "status": 404,
+                    "statusText": "Not Found",
+                    "headers": {
+                      "content-type": "text/plain;charset=UTF-8",
+                      "content-length": "9",
+                      "cf-ray": "a711ab3188bef099-DFW"
+                    }
+                  },
+                  "finding": {
+                    "outcome": "neutral",
+                    "summary": "/api/v1 returned 404 (not 402)"
                   }
                 },
                 {
@@ -2318,7 +2318,7 @@
                     "headers": {
                       "content-type": "application/json",
                       "content-length": "121",
-                      "cf-ray": "a6d4c3fc8b10e98e-IAD",
+                      "cf-ray": "a711ab3178aef099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2336,7 +2336,7 @@
                   }
                 }
               ],
-              "durationMs": 742
+              "durationMs": 446
             },
             "mpp": {
               "status": "neutral",
@@ -2364,7 +2364,7 @@
                     "headers": {
                       "content-type": "application/json",
                       "content-length": "3760",
-                      "cf-ray": "a6d4c3fd2c05e98e-IAD",
+                      "cf-ray": "a711ab3188c4f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2382,7 +2382,7 @@
                   }
                 }
               ],
-              "durationMs": 305
+              "durationMs": 175
             },
             "ucp": {
               "status": "neutral",
@@ -2409,7 +2409,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fc7af1e98e-IAD",
+                      "cf-ray": "a711ab31588bf099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2427,7 +2427,7 @@
                   }
                 }
               ],
-              "durationMs": 593
+              "durationMs": 168
             },
             "acp": {
               "status": "neutral",
@@ -2454,7 +2454,7 @@
                     "statusText": "Not Found",
                     "headers": {
                       "content-type": "text/html; charset=utf-8",
-                      "cf-ray": "a6d4c3fd5c5ce98e-IAD",
+                      "cf-ray": "a711ab31b8e0f099-DFW",
                       "cf-cache-status": "DYNAMIC"
                     }
                   },
@@ -2472,7 +2472,7 @@
                   }
                 }
               ],
-              "durationMs": 339
+              "durationMs": 202
             },
             "ap2": {
               "status": "neutral",
@@ -2598,8 +2598,8 @@
         "status": "fail",
         "score": 0,
         "maxScore": 3,
-        "details": "Agents can still use your MCP server, but people adding servers to their agent apps won't find it in a registry: no verified entry in the official MCP Registry or on Smithery, and no npm or PyPI package of yours that runs as an MCP server. To pass, publish the server to the official MCP Registry under your domain's namespace (com.example/server for example.com, com.example.docs/server for docs.example.com), get a verified Smithery listing with non-zero usage, or publish it to npm or PyPI with \"mcp\" in the package name and your site as its homepage. On npm it needs a `bin` entry so `npx` can start it; on PyPI its summary has to say it is an MCP server. You can also link the registry entry or npm package from your homepage or docs. Smithery did not answer our lookups.",
-        "recommendation": "Publish your MCP server where developers and agent apps look when they add a server: the official MCP Registry (registry.modelcontextprotocol.io) under your domain's namespace, Smithery (smithery.ai), or an npm or PyPI package that runs as an MCP server, with \"mcp\" in the package name. On npm give it a `bin` entry so `npx` can start it; on PyPI say it is an MCP server in its summary. Link the registry entry or package from your homepage or docs, or set the package's homepage to your site, so we can confirm it is yours."
+        "details": "Agents can still use your MCP server, but people adding servers to their agent apps won't find it in a registry: no verified entry in the official MCP Registry, and no npm or PyPI package of yours that runs as an MCP server. To pass, publish the server to the official MCP Registry under your domain's namespace (com.example/server for example.com, com.example.docs/server for docs.example.com), or publish it to npm or PyPI with \"mcp\" in the package name and your site as its homepage. On npm it needs a `bin` entry so `npx` can start it; on PyPI its summary has to say it is an MCP server. You can also link the registry entry or npm package from your homepage or docs.",
+        "recommendation": "Publish your MCP server where developers and agent apps look when they add a server: the official MCP Registry (registry.modelcontextprotocol.io) under your domain's namespace, or an npm or PyPI package that runs as an MCP server, with \"mcp\" in the package name. On npm give it a `bin` entry so `npx` can start it; on PyPI say it is an MCP server in its summary. Link the registry entry or package from your homepage or docs, or set the package's homepage to your site, so we can confirm it is yours."
       },
       {
         "id": "npm-sdk-package",
@@ -2670,7 +2670,7 @@
         "status": "pass",
         "score": 2,
         "maxScore": 2,
-        "details": "Site accessible to 3 agent user-agents (ChatGPT-User, OAI-SearchBot, Claude-User). Can't verify PerplexityBot. Your site refused our request as PerplexityBot. We send it from our own network, so if you allow PerplexityBot only as a verified bot, the real PerplexityBot still gets in. A normal browser visit from us got in.",
+        "details": "Site accessible to 4 agent user-agents (ChatGPT-User, OAI-SearchBot, Claude-User, PerplexityBot).",
         "recommendation": "Let the agents that act for users and search (ChatGPT-User, OAI-SearchBot, Claude-User, PerplexityBot) through your WAF and bot rules. On Cloudflare, allow verified bots rather than matching User-Agent strings, which anyone can fake."
       },
       {
@@ -2694,7 +2694,7 @@
         "status": "fail",
         "score": 0,
         "maxScore": 1,
-        "details": "No official skills self-published on skills.sh (42 community skills with potential relation to this domain found, but only self-published official skills count)",
+        "details": "No official skills self-published on skills.sh (43 community skills with potential relation to this domain found, but only self-published official skills count)",
         "recommendation": "Publish agent skills on skills.sh so AI agents can discover your product's capabilities. Create a SKILL.md in your GitHub repo and register it with 'npx skills add'. See skills.sh/docs."
       },
       {
@@ -2934,7 +2934,7 @@
         "status": "pass",
         "score": 1,
         "maxScore": 1,
-        "details": "Reachable to ChatGPT-User, OAI-SearchBot, Claude-User. Your site refused our request as PerplexityBot. We send it from our own network, so if you allow PerplexityBot only as a verified bot, the real PerplexityBot still gets in. A normal browser visit from us got in. (ChatGPT-User: reachable, OAI-SearchBot: reachable, Claude-User: reachable, PerplexityBot: refused our request)",
+        "details": "Reachable to every agent we tested - ChatGPT-User: reachable, OAI-SearchBot: reachable, Claude-User: reachable, PerplexityBot: reachable",
         "recommendation": "Let ChatGPT-User, OAI-SearchBot, Claude-User, PerplexityBot reach your homepage through your WAF, bot rules, and robots.txt."
       },
       {
@@ -3418,7 +3418,7 @@
         "status": "warning",
         "score": 1,
         "maxScore": 2,
-        "details": "The nonexistent path https://sortmy.london/__ora-404-probe-b4ygq0jx correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
+        "details": "The nonexistent path https://sortmy.london/__ora-404-probe-kxoyrrmo correctly returns HTTP 404. Partial credit: no Markdown error body was detected.",
         "recommendation": "Keep the correct HTTP 404 status. The remaining requirement is a Markdown error body when agents request Accept: text/markdown. Include at least 20 characters explaining the error and a link to your docs, sitemap, or llms.txt. Verify with `curl -sS -L -i -H 'Accept: text/markdown' https://yourdomain.com/some-path-that-does-not-exist`. Check both the final 404 status and the Markdown body with Content-Type: text/markdown. Checking the status alone does not verify the missing requirement."
       },
       {

@@ -72,6 +72,22 @@ const DEFAULT_SETTLE_DELAY_MS = 45000;
  */
 const FALLBACK_CATEGORY: Category = "Trust";
 
+/**
+ * Shared hosting domains where ora.ai can take the platform label as the brand
+ * (`pages` from `*.pages.dev`) and grade checks that don't apply to the site (#77).
+ */
+const PLATFORM_SUFFIXES = [".pages.dev", ".vercel.app", ".netlify.app", ".github.io"];
+
+export function isPlatformSubdomain(url: string): boolean {
+  let hostname: string;
+  try {
+    hostname = new URL(url).hostname.replace(/\.$/, "");
+  } catch {
+    return false;
+  }
+  return PLATFORM_SUFFIXES.some((suffix) => hostname.endsWith(suffix));
+}
+
 export interface OraAiOptions {
   /**
    * Optional ora.ai partner key (manually issued by ora.ai — "contact ora"; out of scope

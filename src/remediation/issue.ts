@@ -8,6 +8,7 @@
  * `2026-08-26-AgentNativeHack-FT-CF-SF/src/execute.ts:37-55` `findOpenIdleDiscoveryIssue`
  * pattern that prevented a 35-duplicate-issue bug class elsewhere in this estate.
  */
+import { isPlatformSubdomain } from "../scan/sources/oraAi.js";
 import type { Finding, ScanRun } from "../types.js";
 import {
   addIssueComment,
@@ -39,6 +40,19 @@ function formatFinding(finding: Finding): string {
   );
 }
 
+const PLATFORM_SUBDOMAIN_NOTE =
+  "> **Note:** this property is a hosting-platform subdomain, so ora.ai's relevance and brand " +
+  "checks may read the platform as the brand. Its score and `oraAi.*` findings are possibly " +
+  "mis-scoped; a check flipping between n/a and fail across runs can be scorer variance, not " +
+  "a site regression.";
+
+/** The note for #77, only when ora.ai actually contributed to what the body shows. */
+function platformNote(scanRun: ScanRun, actionable: Finding[]): string[] {
+  const hasOraAiOutput =
+    scanRun.score !== undefined || actionable.some((finding) => finding.source === "oraAi");
+  return hasOraAiOutput && isPlatformSubdomain(scanRun.url) ? [PLATFORM_SUBDOMAIN_NOTE, ""] : [];
+}
+
 /** Full issue body — always rebuilt from the latest ScanRun and written in place. */
 export function buildIssueBody(scanRun: ScanRun, propertyLabel: string): string {
   const actionable = actionableFindings(scanRun.findings);
@@ -58,6 +72,7 @@ export function buildIssueBody(scanRun: ScanRun, propertyLabel: string): string 
     `Last scanned: ${scanRun.scannedAt}`,
     scoreLine,
     "",
+    ...platformNote(scanRun, actionable),
     "### Findings needing attention",
     "",
     findingsSection,

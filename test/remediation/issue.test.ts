@@ -190,3 +190,37 @@ describe("buildChangelogComment", () => {
     expect(comment).toContain("Outstanding findings: 1");
   });
 });
+
+describe("buildIssueBody — ora.ai note on hosting-platform subdomains (#77)", () => {
+  const oraAiFinding: Finding = {
+    id: "oraAi.openapi-spec",
+    category: "Execution",
+    source: "oraAi",
+    status: "fail",
+    summary: "no OpenAPI spec",
+  };
+  const note = "possibly mis-scoped";
+  const unscored: ScanRun = {
+    propertyId: "p",
+    url: "https://site.pages.dev",
+    scannedAt: "2026-09-16T00:00:00.000Z",
+    findings: [failingFinding],
+  };
+
+  it("adds the note when ora.ai findings need attention", () => {
+    expect(buildIssueBody({ ...unscored, findings: [oraAiFinding] }, "p")).toContain(note);
+  });
+
+  it("adds the note when the run carries ora.ai's score", () => {
+    expect(buildIssueBody({ ...unscored, score: 42 }, "p")).toContain(note);
+  });
+
+  it("omits the note when ora.ai contributed nothing", () => {
+    expect(buildIssueBody(unscored, "p")).not.toContain(note);
+  });
+
+  it("omits the note on a custom domain", () => {
+    const run = { ...unscored, url: "https://sortmy.london", findings: [oraAiFinding], score: 42 };
+    expect(buildIssueBody(run, "p")).not.toContain(note);
+  });
+});

@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `src/remediation/issue.ts`, `src/scan/sources/oraAi.ts` (#77): the remediation issue body notes that ora.ai's
+  score and findings are possibly mis-scoped for properties on a hosting-platform subdomain (`*.pages.dev`,
+  `*.vercel.app`, `*.netlify.app`, `*.github.io`). Scores and finding statuses are unchanged.
 - Licensed under Apache-2.0: `LICENSE`, the `license` field in both `package.json` files, and a README section.
 - `scanOraAi(url, { fresh: true })` (#74): sends ora.ai's documented `force: true` field on
   `POST /api/scan`, so a scan right after a deploy runs live instead of returning a stored result

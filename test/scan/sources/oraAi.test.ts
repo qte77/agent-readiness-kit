@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { scanOraAi } from "../../../src/scan/sources/oraAi.js";
+import { isPlatformSubdomain, scanOraAi } from "../../../src/scan/sources/oraAi.js";
 
 const URL_UNDER_TEST = "https://qte77.github.io";
 const SCAN_ENDPOINT = "https://ora.ai/api/scan";
@@ -676,5 +676,29 @@ describe("scanOraAi with fresh: true (#74)", () => {
 
     expect(postBodies()).toEqual([{ url: "example.com", force: true }]);
     expect(result.score).toBe(60);
+  });
+});
+
+describe("isPlatformSubdomain (#77)", () => {
+  it.each([
+    "https://example.pages.dev",
+    "https://app.vercel.app",
+    "https://site.netlify.app/docs",
+    "https://qte77.github.io/agenthud-agui-a2ui/",
+    "https://QTE77.GitHub.IO.",
+  ])("flags %s", (url) => {
+    expect(isPlatformSubdomain(url)).toBe(true);
+  });
+
+  it.each([
+    "https://sortmy.london",
+    "https://pages.dev",
+    "https://notpages.dev",
+    "https://evilgithub.io",
+    "https://github.io.example.com",
+    "https://example.com/x.pages.dev",
+    "not a url",
+  ])("does not flag %s", (url) => {
+    expect(isPlatformSubdomain(url)).toBe(false);
   });
 });
